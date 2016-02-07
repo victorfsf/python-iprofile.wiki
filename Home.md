@@ -127,7 +127,7 @@ Once you create your profile, you'll see a folder `.iprofiles` in your project's
     └── README
 ```
 
-The `*.py` and `*.ipy` files are empty by default, so you'll need edit the ones you need. Let's put the `%autoreload` config inside the `00_config.ipy` file:
+The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the ones you need. Let's put the `%autoreload` config inside the `00_config.ipy` file:
 
 ```
 %load_ext autoreload
