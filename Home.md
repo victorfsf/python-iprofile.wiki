@@ -134,7 +134,7 @@ The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the on
 %autoreload 2
 ```
 
-Remember to save the file if you didn't create symlinks or used the `init` command.
+Remember to save the file if you used the `init` command or didn't create symlinks.
 
 #### Adding new files
 
