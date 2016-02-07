@@ -14,7 +14,7 @@ $ pip install python-iprofile
 
 ## Usage
 
-Bellow you'll find instructions on how to properly use the CLI.
+Bellow you'll find instructions on how to properly use the CLI. If you need a more organized way to learn about the commands, check the [Commands Reference](#) page.
 
 ### Running IProfile
 
