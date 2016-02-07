@@ -2,7 +2,7 @@
 
 Install via pip:
 
-```bash
+```
 $ pip install python-iprofile
 ```
 
@@ -18,13 +18,13 @@ Bellow you'll find instructions on how to properly use the CLI. If you need a mo
 
 ### Running IProfile
 
-```bash
+```
 $ iprofile
 ```
 
 ###### or, using the 'help' option:
 
-```bash
+```
 $ iprofile --help
 ```
 
@@ -66,20 +66,20 @@ There are three ways to create a profile:
 
 Let's consider a project named `potatoes` and i want to create a new profile to activate the IPython's `%autoreload` config.
 
-```bash
+```
 $ iprofile init autoreload
 ```
 
 ###### Output:
 
-```bash
+```
 Created a new Profile 'autoreload'!
 Profile path: '/path/to/potatoes/.iprofiles/autoreload/'
 ```
 
 #### Saving the Profile
 
-```bash
+```
 $ iprofile save autoreload [--no-symlinks]
 ```
 
@@ -98,7 +98,7 @@ Profile saved!
 
 By Creating it, you can skip the `init` and `save` commands above.
 
-```bash
+```
 $ iprofile create autoreload [--no-symlinks]
 ``` 
 
@@ -135,3 +135,43 @@ The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the on
 ```
 
 Remember to save the file if you didn't create symlinks or used the `init` command.
+
+#### Adding new files
+
+If you need multiple files to create a better structure or just want to rename some files, you'll need to run the `save` command everytime a file is created/renamed, so it can be saved on IPython's path. See the example bellow.
+
+Here's your `.iprofiles`folder, saved on your project directory, with a new file and a renamed file:
+
+```
+.iprofiles
+└── autoreload
+    ├── 00_autoreload.ipy
+    ├── 01_imports.py
+    ├── 02_scripts.py
+    └── README
+```
+
+Here's the `.ipython` folder (default IPython configuration folder, `~/.ipython`), as you can see, it's unchanged, except for the broken link `00_config.ipy` (if symlinks were created), since it was renamed to `00_autoreload.ipy`.
+
+```
+.ipython
+└── profile_potatoes_autoreload
+    └── startup
+        ├── 00_config.ipy (broken)
+        ├── 01_imports.py
+        └── README
+```
+
+Now let's run the `save` command again: `$ iprofile save autoreload [--no-symlinks]`:
+
+```
+.ipython
+└── profile_potatoes_autoreload
+    └── startup
+        ├── 00_autoreload.ipy
+        ├── 01_imports.py
+        ├── 02_scripts.py
+        └── README
+```
+
+As you can see, the files were updated, but remember that if you use symlinks, there's no need to run the `save` command everytime you change a file's content, only if you rename/add new ones.
