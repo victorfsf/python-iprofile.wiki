@@ -53,7 +53,7 @@ Commands:
 There are three ways to create a profile:
 
 - Initializing it on your project, locally (without sending it to IPython's folder).
-- Creating it without symlinks (so every change on existing files will needs to be [saved](#saving-the-profile).
+- Creating it without symlinks (so every change on existing files needs to be [saved](#saving-the-profile).
 - Creating it with symlinks (so every change on existing files will be saved automatically).
 
 #### Initializing a Profile on your project
