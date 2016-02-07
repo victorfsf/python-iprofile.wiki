@@ -14,15 +14,23 @@ $ pip install python-iprofile
 
 ## Usage
 
+Bellow you'll find instructions on how to properly use the CLI.
+
 ### Running IProfile
 
 ```bash
 $ iprofile
 ```
 
-###### Output:
+###### or, using the 'help' option:
 
 ```bash
+$ iprofile --help
+```
+
+###### Output:
+
+```
 Usage: iprofile [OPTIONS] COMMAND [ARGS]...
 
   IProfile CLI
@@ -44,4 +52,65 @@ Commands:
   save        Save changes to IPython's path.
   shell       Open IPython with a given profile name (or the active profile).
 
+```
+
+### Creating a new Profile
+
+There are three ways to create a profile:
+
+- Initializing it on your project, locally (without sending it to IPython's folder)
+- Creating it without symlinks (so every change on existing files will need you to [save](#saving-the-profile) them)
+- Creating it with symlinks (so every change on existing files will be saved automatically)
+
+#### Initializing a Profile on your project
+
+Let's consider a project named `potatoes` and i want to create a new profile to activate the IPython's `%autoreload` config.
+
+```bash
+$ iprofile init autoreload
+```
+
+###### Output:
+
+```bash
+Created a new Profile 'autoreload'!
+Profile path: '/path/to/potatoes/.iprofiles/autoreload/'
+```
+
+#### Saving the Profile
+
+```bash
+$ iprofile save autoreload [--no-symlinks]
+```
+
+###### Output:
+
+```bash
+Saving files as symlinks... **
+IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
+Profile saved!
+
+
+[**] 'Saving files without symlinks... --> in case you set the --no-symlinks option'
+```
+
+#### Creating the Profile
+
+By Creating it, you can skip the `init` and `save` commands above.
+
+```bash
+$ iprofile create autoreload [--no-symlinks]
+``` 
+
+###### Output:
+
+```bash
+Created a new Profile 'autoreload'!
+Profile path: '/path/to/potatoes/.iprofiles/autoreload/'
+Saving files as symlinks... **
+IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
+Profile saved!
+
+
+[**] 'Saving files without symlinks... --> in case you set the --no-symlinks option'
 ```
