@@ -58,9 +58,9 @@ Commands:
 
 There are three ways to create a profile:
 
-- Initializing it on your project, locally (without sending it to IPython's folder)
-- Creating it without symlinks (so every change on existing files will need you to [save](#saving-the-profile) them)
-- Creating it with symlinks (so every change on existing files will be saved automatically)
+- Initializing it on your project, locally (without sending it to IPython's folder).
+- Creating it without symlinks (so every change on existing files will needs to be [saved](#saving-the-profile).
+- Creating it with symlinks (so every change on existing files will be saved automatically).
 
 #### Initializing a Profile on your project
 
@@ -85,13 +85,13 @@ $ iprofile save autoreload [--no-symlinks]
 
 ###### Output:
 
-```bash
+```
 Saving files as symlinks... **
 IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
 
 
-[**] 'Saving files without symlinks... --> in case you set the --no-symlinks option'
+[**] Saving files without symlinks... --> in case you set the "--no-symlinks" option
 ```
 
 #### Creating the Profile
@@ -104,7 +104,7 @@ $ iprofile create autoreload [--no-symlinks]
 
 ###### Output:
 
-```bash
+```
 Created a new Profile 'autoreload'!
 Profile path: '/path/to/potatoes/.iprofiles/autoreload/'
 Saving files as symlinks... **
@@ -112,5 +112,26 @@ IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
 
 
-[**] 'Saving files without symlinks... --> in case you set the --no-symlinks option'
+[**] Saving files without symlinks... --> in case you set the "--no-symlinks" option
 ```
+
+#### Editing the startup files
+
+Once you create your profile, you'll see a folder `.iprofiles` in your project's root directory. Here's how it will look like for a profile called `autoreload`:
+
+```
+.iprofiles
+└── autoreload
+    ├── 00_config.ipy
+    ├── 01_imports.py
+    └── README
+```
+
+The `*.py` and `*.ipy` files are empty by default, so you'll need edit the ones you need. Let's put the `%autoreload` config inside the `00_config.ipy` file:
+
+```
+%load_ext autoreload
+%autoreload 2
+```
+
+Remember to save the file if you didn't create symlinks or used the `init` command.
