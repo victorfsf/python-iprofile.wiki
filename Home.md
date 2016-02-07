@@ -85,7 +85,7 @@ IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
 
 
-[**] Saving files without symlinks... in case you set the --no-symlinks option
+[**] Saving files without symlinks... -> in case you set the --no-symlinks option
 ```
 
 #### Creating the Profile
@@ -106,7 +106,7 @@ IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
 
 
-[**] Saving files without symlinks... in case you set the --no-symlinks option
+[**] Saving files without symlinks... -> in case you set the --no-symlinks option
 ```
 
 #### Editing the startup files
