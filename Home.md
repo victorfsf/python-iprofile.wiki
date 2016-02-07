@@ -19,13 +19,7 @@ Bellow you'll find instructions on how to properly use the CLI. If you need a mo
 ### Running IProfile
 
 ```
-$ iprofile
-```
-
-###### or, using the 'help' option:
-
-```
-$ iprofile --help
+$ iprofile [--help]
 ```
 
 ###### Output:
