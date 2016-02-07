@@ -1,3 +1,5 @@
+# IMPORTANT: Still in ALPHA, changes will be made and the documentation is incomplete!
+
 ## Installation
 
 Install via pip:
@@ -169,3 +171,7 @@ Now let's run the `save` command again: `$ iprofile save autoreload [--no-symlin
 ```
 
 As you can see, the files were updated, but remember that if you use symlinks, there's no need to run the `save` command everytime you change a file's content, only if you rename/add new ones.
+
+### Activating a Profile
+
+To avoid writing the proT
