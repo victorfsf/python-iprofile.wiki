@@ -174,4 +174,3 @@ As you can see, the files were updated, but remember that if you use symlinks, t
 
 ### Activating a Profile
 
-To avoid writing the proT
