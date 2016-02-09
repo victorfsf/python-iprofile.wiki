@@ -113,7 +113,7 @@ Profile saved!
 
 #### Editing the startup files
 
-Once you create your profile, you'll see a folder `.iprofiles` in your project's root directory. Here's how it will look like for a profile called `autoreload`:
+Once you create your profile, you'll see a folder `iprofiles` in your project's root directory. Here's how it will look like for a profile called `autoreload`:
 
 ```
 .iprofiles
