@@ -12,7 +12,7 @@ $ pip install python-iprofile
 
 - IProfile will provide you with a portable way of creating and managing your IPython profiles startup scripts: instead of importing everything via `%cpaste` or line by line, all you need to do is create, edit it with your configurations and run your profile by using the provided CLI.
 
-- The profiles you created will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#).
+- The profiles you created will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-a-ipython-shell).
 
 ## Usage
 
@@ -152,7 +152,7 @@ Activating a profile will give you the power to open the shell without typing th
 $ iprofile activate autoreload
 ``` 
 
-Once activated, all you got to do to open the shell with your profile settings is run:
+Once activated, all you got to do to open the shell with your profile settings is:
 
 ```
 $ iprofile shell
