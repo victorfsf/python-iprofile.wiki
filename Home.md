@@ -118,9 +118,11 @@ Once you create your profile, you'll see a folder `.iprofiles` in your project's
 ```
 .iprofiles
 └── autoreload
-    ├── 00_config.ipy
-    ├── 01_imports.py
-    └── README
+    ├── ipython_config.py
+    └── startup
+        ├── 00_config.ipy
+        ├── 01_imports.py
+        └── README
 ```
 
 The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the ones you need. Let's put the `%autoreload` config inside the `00_config.ipy` file:
@@ -130,47 +132,8 @@ The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the on
 %autoreload 2
 ```
 
-Remember to save the file if you used the `init` command or didn't create symlinks.
+Remember to (save)[#saving-the-profile] the profile if you used the `init` command or didn't create symlinks. 
 
-#### Adding new files
-
-If you need multiple files to create a better structure or just want to rename some files, you'll need to run the `save` command everytime a file is created/renamed, so it can be saved on IPython's path. See the example bellow.
-
-Here's your `.iprofiles`folder, saved on your project directory, with a new file and a renamed file:
-
-```
-.iprofiles
-└── autoreload
-    ├── 00_autoreload.ipy
-    ├── 01_imports.py
-    ├── 02_scripts.py
-    └── README
-```
-
-Here's the `.ipython` folder (default IPython configuration folder, `~/.ipython`), as you can see, it's unchanged, except for the broken link `00_config.ipy` (if symlinks were created), since it was renamed to `00_autoreload.ipy`.
-
-```
-.ipython
-└── profile_potatoes_autoreload
-    └── startup
-        ├── 00_config.ipy (broken)
-        ├── 01_imports.py
-        └── README
-```
-
-Now let's run the `save` command again: `$ iprofile save autoreload [--no-symlinks]`:
-
-```
-.ipython
-└── profile_potatoes_autoreload
-    └── startup
-        ├── 00_autoreload.ipy
-        ├── 01_imports.py
-        ├── 02_scripts.py
-        └── README
-```
-
-As you can see, the files were updated, but remember that if you use symlinks, there's no need to run the `save` command everytime you change a file's content, only if you rename/add new ones.
+You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
 
 ### Activating a Profile
-
