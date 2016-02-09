@@ -60,7 +60,7 @@ There are three ways to create a profile:
 
 #### Initializing a Profile on your project
 
-Let's consider a project named `potatoes` and i want to create a new profile to activate the IPython's `%autoreload` config.
+Let's consider a project named `potatoes` and I want to create a new profile to activate the IPython's `%autoreload` config.
 
 ```
 $ iprofile init autoreload
@@ -166,7 +166,7 @@ If you want to deactivate the profile, just run:
 $ iprofile deactivate
 ``` 
 
-#### Checking which profile is active
+#### Checking which Profile is active
 
 To see which profile is active, run:
 
