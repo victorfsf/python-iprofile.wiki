@@ -146,7 +146,7 @@ $ iprofile shell autoreload
 
 #### Activating a Profile
 
-Activating a profile will give you the power to open the shell without saying the profile's name.
+Activating a profile will give you the power to open the shell without typing the profile's name.
 
 ```
 $ iprofile activate autoreload
