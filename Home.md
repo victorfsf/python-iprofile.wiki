@@ -12,7 +12,7 @@ $ pip install python-iprofile
 
 - IProfile will provide you with a portable way of creating and managing your IPython profiles startup scripts: instead of importing everything via `%cpaste` or line by line, all you need to do is create, edit it with your configurations and run your profile by using the provided CLI.
 
-- The profiles you created will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-a-ipython-shell).
+- The profiles you created will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-the-ipython-shell).
 
 ## Usage
 
@@ -136,7 +136,7 @@ Remember to [save](#saving-the-profile) the profile if you used the `init` comma
 
 You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
 
-### Opening a IPython shell
+### Opening the IPython shell
 
 Once you have a profile, you can simply run the command bellow to open the IPython shell with your profile settings.
 
