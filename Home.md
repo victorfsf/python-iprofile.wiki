@@ -136,4 +136,40 @@ Remember to [save](#saving-the-profile) the profile if you used the `init` comma
 
 You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
 
-### Activating a Profile
+### Opening a IPython shell
+
+Once you have a profile, you can simply run the command bellow to open the IPython shell with your profile settings.
+
+```
+$ iprofile shell autoreload
+``` 
+
+#### Activating a Profile
+
+Activating a profile will give you the power to open the shell without saying the profile's name.
+
+```
+$ iprofile activate autoreload
+``` 
+
+Once activated, all you got to do to open the shell with your profile settings is run:
+
+```
+$ iprofile shell
+``` 
+
+#### Deactivating the Profile
+
+If you want to deactivate the profile, just run:
+
+```
+$ iprofile deactivate
+``` 
+
+#### Checking which profile is active
+
+To see which profile is active, run:
+
+```
+$ iprofile active
+``` 
