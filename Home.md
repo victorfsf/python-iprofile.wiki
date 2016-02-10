@@ -9,7 +9,7 @@
         - [Saving the Profile](#saving-the-profile)
         - [Creating the Profile](#creating-the-profile)
         - [Editing the startup files](#editing-the-startup-files)
-    - [Opening IPython shell](#opening-the-ipython-shell)
+    - [Opening IPython shell](#opening-ipython-shell)
         - [Activating a Profile](#activating-a-profile)
         - [Deactivating a Profile](#deactivating-a-profile)
         - [Checking which Profile is active](#checking-which-profile-is-active)
