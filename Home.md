@@ -14,7 +14,7 @@
         - [Deactivating a Profile](#deactivating-a-profile)
         - [Checking which Profile is active](#checking-which-profile-is-active)
     - [Deleting Profiles](#deleting-profiles)
-        - [Removing only the IPython Profile](#removing-only-the-ipython-Profile)
+        - [Removing only the IPython Profile](#removing-only-the-ipython-profile)
         - [Completely removing the profile](#completely-removing-the-profile)
 
 ## Installation
