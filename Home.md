@@ -90,7 +90,7 @@ $ iprofile init autoreload
 
 ```
 Created a new Profile 'autoreload'!
-Profile path: '/path/to/potatoes/.iprofiles/autoreload/'
+Profile path: '/path/to/potatoes/iprofiles/autoreload/'
 ```
 
 #### Saving the Profile
@@ -122,7 +122,7 @@ $ iprofile create autoreload [--no-symlinks]
 
 ```
 Created a new Profile 'autoreload'!
-Profile path: '/path/to/potatoes/.iprofiles/autoreload/'
+Profile path: '/path/to/potatoes/iprofiles/autoreload/'
 Saving files as symlinks... **
 IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
@@ -136,7 +136,7 @@ Profile saved!
 Once you create your profile, you'll see a folder `iprofiles` in your project's root directory. Here's how it will look like for a profile called `autoreload`:
 
 ```
-.iprofiles
+iprofiles
 └── autoreload
     ├── ipython_config.py
     └── startup
@@ -264,7 +264,7 @@ Are you sure you want to delete all your profiles? [y/N]: y
 Attempting to remove IPython profile at '/path/to/.ipython/profile_potatoes_autoreload/'...
 IPython profile 'profile_potatoes_autoreload' successfully removed!
 Successfully cleared 1 profile.
-Attempting to remove profile at '/path/to/potatoes/.iprofiles/autoreload/'...
+Attempting to remove profile at '/path/to/potatoes/iprofiles/autoreload/'...
 Profile 'autoreload' successfully removed!
 Successfully deleted 1 profile.
 ```
@@ -275,6 +275,16 @@ To list all the profiles inside your project, run:
 
 ```
 $ iprofile list
+```
+
+###### Output:
+
+```
+1 profile was found:
+
+Name: autoreload
+IPython profile path:	/path/to/.ipython/profile_potatoes_autoreload
+Project profile path:	/path/to/potatoes/iprofiles/autoreload
 ```
 
 If you just want the profiles **names**, then run:
@@ -298,7 +308,7 @@ $ iprofile list --show-only paths
 ###### Output:
 
 ```
-/path/to/.ipython/profile_potatoes_autoreload/
+/path/to/.ipython/profile_potatoes_autoreload
 ```
 
 ***
