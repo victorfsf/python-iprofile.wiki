@@ -296,11 +296,11 @@ $ iprofile shell autoreload
 ```
 
 ```
-$ iprofile shell autoreload -- -no-autoindent --log-level=DEBUG
+$ iprofile shell autoreload -- --no-autoindent --log-level=DEBUG
 ```
 
 ```
-$ iprofile shell . -- -no-autoindent --log-level=DEBUG
+$ iprofile shell . -- --no-autoindent --log-level=DEBUG
 ```
 
 ***
