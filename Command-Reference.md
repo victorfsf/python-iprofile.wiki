@@ -1,1 +1,129 @@
 # Sumary
+
+- [IProfile Command List](#iprofile-command-list)
+- [Command: ACTIVATE](#command-activate)
+- [Command: CREATE](#command-create)
+- [Command: DEACTIVATE](#command-deactivate)
+- [Command: DELETE](#command-delete)
+- [Command: INIT](#command-init)
+- [Command: LIST](#command-list)
+- [Command: SAVE](#command-save)
+- [Command: SHELL](#command-shell)
+
+## IProfile Command List:
+
+```
+Usage: -c [OPTIONS] COMMAND [ARGS]...
+
+  IProfile CLI
+
+  A CLI for handling IPython 4+ profiles startup scripts
+
+Options:
+  --version  Show the version and exit.
+  --help     Show this message and exit.
+
+Commands:
+  activate    Set the active profile for IPython.
+  active      Show the active profile.
+  clear       Remove the profile from IPython's path.
+  create      Create a new profile and save it on IPython's path.
+  deactivate  Deactivate the active profile for IPython.
+  delete      Completely delete the profile and its files.
+  init        Create a new profile without saving it on IPython's path.
+  list        Show a list of all profiles.
+  save        Save changes to IPython's path.
+  shell       Open IPython with a given profile name (or the active profile).
+```
+
+
+## Command: [ACTIVATE](#command-activate)
+
+###### Description: Set the active profile for IPython.
+
+```
+Usage: iprofile activate [OPTIONS] NAME
+
+  Set the active profile for IPython.
+
+Options:
+  --help  Show this message and exit.
+```
+
+##### Example:
+
+```
+$ iprofile activate autoreload
+```
+
+
+## Command: [ACTIVE](#command-active)
+
+###### Description: Show the active profile.
+
+```
+Usage: iprofile active [OPTIONS]
+
+  Show the active profile.
+
+Options:
+  --help  Show this message and exit.
+```
+
+##### Example:
+
+```
+$ iprofile active
+```
+
+
+## Command: [CLEAR](#command-clear)
+
+```
+```
+
+## Command: [CREATE](#command-create)
+
+###### Description:  Create a new profile and save it on IPython's path.
+
+```
+Usage: iprofile create [OPTIONS] NAME
+
+  Create a new profile and save it on IPython's path.
+
+Options:
+  --no-symlink        Doesn't save the files as symlinks.
+  --profile-dir PATH  Set the IPython profile path.
+  --help              Show this message and exit.
+```
+
+##### Example:
+
+```
+$ iprofile create autoreload --no-symlink --profile-dir="~/profiles/autoreload/"
+```
+
+
+## Command: [DEACTIVATE](#command-deactivate)
+
+
+
+## Command: [DELETE](#command-delete)
+
+
+
+## Command: [INIT](#command-init)
+
+
+
+## Command: [LIST](#command-list)
+
+
+
+## Command: [SAVE](#command-save)
+
+
+
+## Command: [SHELL](#command-shell)
+
+
