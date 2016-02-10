@@ -197,7 +197,7 @@ If no name is specified, it will clear every Profile you have listed on your pro
 $ iprofile clear [--no-input]
 ```
 
-###### Output (if --no-input wasn't set):
+###### Output:
 
 ```
 Are you sure you want to delete all your profiles? [y/N]: y
@@ -221,7 +221,7 @@ If no name is specified, it will delete every Profile you have listed on your pr
 $ iprofile delete [--no-input]
 ```
 
-###### Output (if --no-input wasn't set):
+###### Output:
 
 ```
 Are you sure you want to delete all your profiles? [y/N]: y
