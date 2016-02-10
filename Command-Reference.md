@@ -117,7 +117,19 @@ Options:
   --help              Show this message and exit.
 ```
 
-##### Example:
+##### Examples:
+
+```
+$ iprofile create autoreload
+```
+
+```
+$ iprofile create autoreload --no-symlink
+```
+
+```
+$ iprofile create autoreload --profile-dir="~/profiles/autoreload/"
+```
 
 ```
 $ iprofile create autoreload --no-symlink --profile-dir="~/profiles/autoreload/"
@@ -149,7 +161,7 @@ $ iprofile deactivate
 ###### Description: Completely delete the profile and its files.
 
 ```
-Usage: -c delete [OPTIONS] [NAME]
+Usage: iprofile delete [OPTIONS] [NAME]
 
   Completely delete the profile and its files.
 
@@ -171,15 +183,115 @@ $ iprofile delete --no-input
 
 ## Command: [INIT](#command-init)
 
+###### Description: Create a new profile without saving it on IPython's path.
+
+```
+Usage: iprofile init [OPTIONS] NAME
+
+  Create a new profile without saving it on IPython's path.
+
+Options:
+  --profile-dir PATH  Set the IPython profile path.
+  --help              Show this message and exit.
+```
+
+##### Examples:
+
+```
+$ iprofile init autoreload
+```
+
+```
+$ iprofile init autoreload --profile-dir="~/profiles/autoreload/"
+```
 
 
 ## Command: [LIST](#command-list)
 
+###### Description: Show a list of all profiles.
+
+```
+Usage: iprofiles list [OPTIONS]
+
+  Show a list of all profiles.
+
+Options:
+  --show-only [names|paths]  Show only the specified atribute.
+  --help                     Show this message and exit.
+```
+
+# Examples:
+
+```
+$ iprofile list
+```
+
+```
+$ iprofile list --show-only names
+```
+
+```
+$ iprofile list --show-only paths
+```
 
 
 ## Command: [SAVE](#command-save)
 
+###### Description: Save changes to IPython's path.
+
+```
+Usage: iprofile save [OPTIONS] [NAME]
+
+  Save changes to IPython's path.
+
+Options:
+  --no-symlink  Doesn't save the files as symlinks.
+  --help        Show this message and exit.
+```
+
+# Examples:
+
+```
+$ iprofile save autoreload
+```
+
+```
+$ iprofile save autoreload --no-symlinks
+```
 
 
 ## Command: [SHELL](#command-shell)
 
+######  Open IPython with a given profile name (or the active profile).
+
+```
+Usage: iprofile shell [OPTIONS] [NAME] [IPYTHON_OPTIONS]...
+
+  Open IPython with a given profile name (or the active profile).
+
+Options:
+  --help  Show this message and exit.
+
+```
+
+# Examples:
+
+```
+$ iprofile shell 
+```
+
+```
+$ iprofile shell autoreload
+```
+
+```
+$ iprofile shell autoreload -- -no-autoindent --log-level=DEBUG
+```
+
+```
+$ iprofile shell . -- -no-autoindent --log-level=DEBUG
+```
+
+***
+
+### [Back to Top](#)
