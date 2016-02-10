@@ -33,11 +33,11 @@ $ pip install python-iprofile
 
 - The profiles you created will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-the-ipython-shell).
 
-## Usage
+# Usage
 
 Bellow you'll find instructions on how to properly use the CLI. If you need a more organized way to learn about the commands, check the [Command Reference](/victorfsf/python-iprofile/wiki/command-Reference) page.
 
-### Running IProfile
+## Running IProfile
 
 ```
 $ iprofile [--help]
@@ -70,7 +70,7 @@ Commands:
 
 ```
 
-### Creating a new Profile
+## Creating a new Profile
 
 There are three ways to create a profile:
 
@@ -156,7 +156,7 @@ Remember to [save](#saving-the-profile) the profile if you used the `init` comma
 
 You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
 
-### Opening IPython shell
+## Opening IPython shell
 
 Once you have a profile, you can simply run the command bellow to open the IPython shell with your profile settings.
 
@@ -214,7 +214,7 @@ $ iprofile shell autoreload -- --no-autoindent --log-level=DEBUG
 $ iprofile shell . -- --confirm-exit
 ```
 
-### Deleting Profiles
+## Deleting Profiles
 
 You can delete your profile in two ways: 
 
@@ -269,7 +269,7 @@ Profile 'autoreload' successfully removed!
 Successfully deleted 1 profile.
 ```
 
-### Listing Profiles
+## Listing Profiles
 
 To list all the profiles inside your project, run:
 
