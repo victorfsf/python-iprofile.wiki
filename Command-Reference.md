@@ -79,8 +79,28 @@ $ iprofile active
 
 ## Command: [CLEAR](#command-clear)
 
+###### Description: Remove the profile from IPython's path.
+
 ```
+Usage: iprofile clear [OPTIONS] [NAME]
+
+  Remove the profile from IPython's path.
+
+Options:
+  --no-input  Take no input from the command.
+  --help      Show this message and exit.
 ```
+
+##### Examples:
+
+```
+$ iprofile clear autoreload
+```
+
+```
+$ iprofile clear --no-input
+```
+
 
 ## Command: [CREATE](#command-create)
 
