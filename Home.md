@@ -268,3 +268,39 @@ Attempting to remove profile at '/path/to/potatoes/.iprofiles/autoreload/'...
 Profile 'autoreload' successfully removed!
 Successfully deleted 1 profile.
 ```
+
+### Listing Profiles
+
+To list all the profiles inside your project, run:
+
+```
+$ iprofile list
+```
+
+If you just want the profiles **names**, then run:
+
+```
+$ iprofile list --show-only names
+```
+
+###### Output:
+
+```
+autoreload
+```
+
+If you just want the profiles **paths**, then run:
+
+```
+$ iprofile list --show-only paths
+```
+
+###### Output:
+
+```
+/path/to/.ipython/profile_potatoes_autoreload/
+```
+
+***
+
+### [^ Back to Top ^](#)
