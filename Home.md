@@ -9,7 +9,7 @@
         - [Saving the Profile](#saving-the-profile)
         - [Creating the Profile](#creating-the-profile)
         - [Editing the startup files](#editing-the-startup-files)
-    - [Opening the IPython shell](#opening-the-ipython-shell)
+    - [Opening IPython shell](#opening-the-ipython-shell)
         - [Activating a Profile](#activating-a-profile)
         - [Deactivating a Profile](#deactivating-a-profile)
         - [Checking which Profile is active](#checking-which-profile-is-active)
@@ -156,7 +156,7 @@ Remember to [save](#saving-the-profile) the profile if you used the `init` comma
 
 You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
 
-### Opening the IPython shell
+### Opening IPython shell
 
 Once you have a profile, you can simply run the command bellow to open the IPython shell with your profile settings.
 
