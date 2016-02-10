@@ -104,7 +104,7 @@ $ iprofile clear --no-input
 
 ## Command: [CREATE](#command-create)
 
-###### Description:  Create a new profile and save it on IPython's path.
+###### Description: Create a new profile and save it on IPython's path.
 
 ```
 Usage: iprofile create [OPTIONS] NAME
@@ -126,10 +126,47 @@ $ iprofile create autoreload --no-symlink --profile-dir="~/profiles/autoreload/"
 
 ## Command: [DEACTIVATE](#command-deactivate)
 
+###### Description: Deactivate the active profile for IPython.
+
+```
+Usage: iprofile deactivate [OPTIONS]
+
+  Deactivate the active profile for IPython.
+
+Options:
+  --help  Show this message and exit.
+```
+
+##### Example:
+
+```
+$ iprofile deactivate
+```
 
 
 ## Command: [DELETE](#command-delete)
 
+###### Description: Completely delete the profile and its files.
+
+```
+Usage: -c delete [OPTIONS] [NAME]
+
+  Completely delete the profile and its files.
+
+Options:
+  --no-input  Take no input from the command.
+  --help      Show this message and exit.
+```
+
+##### Examples:
+
+```
+$ iprofile delete autoreload
+```
+
+```
+$ iprofile delete --no-input
+```
 
 
 ## Command: [INIT](#command-init)
@@ -145,5 +182,4 @@ $ iprofile create autoreload --no-symlink --profile-dir="~/profiles/autoreload/"
 
 
 ## Command: [SHELL](#command-shell)
-
 
