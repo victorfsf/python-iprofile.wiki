@@ -283,7 +283,6 @@ Usage: iprofile shell [OPTIONS] [NAME] [IPYTHON_OPTIONS]...
 
 Options:
   --help  Show this message and exit.
-
 ```
 
 ##### Examples:
