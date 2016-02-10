@@ -10,6 +10,8 @@
 - [Command: SAVE](#command-save)
 - [Command: SHELL](#command-shell)
 
+***
+
 ## IProfile Command List:
 
 ```
@@ -36,6 +38,7 @@ Commands:
   shell       Open IPython with a given profile name (or the active profile).
 ```
 
+***
 
 ## Command: [ACTIVATE](#command-activate)
 
@@ -56,6 +59,7 @@ Options:
 $ iprofile activate autoreload
 ```
 
+***
 
 ## Command: [ACTIVE](#command-active)
 
@@ -76,6 +80,7 @@ Options:
 $ iprofile active
 ```
 
+***
 
 ## Command: [CLEAR](#command-clear)
 
@@ -101,6 +106,7 @@ $ iprofile clear autoreload
 $ iprofile clear --no-input
 ```
 
+***
 
 ## Command: [CREATE](#command-create)
 
@@ -135,6 +141,7 @@ $ iprofile create autoreload --profile-dir="~/profiles/autoreload/"
 $ iprofile create autoreload --no-symlink --profile-dir="~/profiles/autoreload/"
 ```
 
+***
 
 ## Command: [DEACTIVATE](#command-deactivate)
 
@@ -155,6 +162,7 @@ Options:
 $ iprofile deactivate
 ```
 
+***
 
 ## Command: [DELETE](#command-delete)
 
@@ -180,6 +188,7 @@ $ iprofile delete autoreload
 $ iprofile delete --no-input
 ```
 
+***
 
 ## Command: [INIT](#command-init)
 
@@ -205,6 +214,7 @@ $ iprofile init autoreload
 $ iprofile init autoreload --profile-dir="~/profiles/autoreload/"
 ```
 
+***
 
 ## Command: [LIST](#command-list)
 
@@ -220,7 +230,7 @@ Options:
   --help                     Show this message and exit.
 ```
 
-# Examples:
+##### Examples:
 
 ```
 $ iprofile list
@@ -234,6 +244,7 @@ $ iprofile list --show-only names
 $ iprofile list --show-only paths
 ```
 
+***
 
 ## Command: [SAVE](#command-save)
 
@@ -249,7 +260,7 @@ Options:
   --help        Show this message and exit.
 ```
 
-# Examples:
+##### Examples:
 
 ```
 $ iprofile save autoreload
@@ -259,6 +270,7 @@ $ iprofile save autoreload
 $ iprofile save autoreload --no-symlinks
 ```
 
+***
 
 ## Command: [SHELL](#command-shell)
 
@@ -274,7 +286,7 @@ Options:
 
 ```
 
-# Examples:
+##### Examples:
 
 ```
 $ iprofile shell 
@@ -294,4 +306,4 @@ $ iprofile shell . -- -no-autoindent --log-level=DEBUG
 
 ***
 
-### [Back to Top](#)
+### [^ Back to Top ^](#)
