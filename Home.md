@@ -13,9 +13,11 @@
         - [Activating a Profile](#activating-a-profile)
         - [Deactivating a Profile](#deactivating-a-profile)
         - [Checking which Profile is active](#checking-which-profile-is-active)
+        - [Using IPython Options](#using-ipython-options)
     - [Deleting Profiles](#deleting-profiles)
         - [Removing only the IPython Profile](#removing-only-the-ipython-profile)
         - [Completely removing the profile](#completely-removing-the-profile)
+    - [Listing Profiles](#listing-profiles)
 
 ## Installation
 
@@ -191,6 +193,26 @@ To see which profile is active, run:
 ```
 $ iprofile active
 ``` 
+
+#### Using IPython Options
+
+The IPython shell comes with a load of optional parameters to use, which can be called through the shell command by running:
+
+```
+$ iprofile shell autoreload -- [IPython Options]
+```
+
+So, if you want to use the `--no-autoindent` and `--log-level=DEBUG` options:
+
+```
+$ iprofile shell autoreload -- --no-autoindent --log-level=DEBUG
+```
+
+**IMPORTANT**: If the profile name is not defined, put a dot before using the IPython options:
+
+```
+$ iprofile shell . -- --confirm-exit
+```
 
 ### Deleting Profiles
 
