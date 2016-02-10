@@ -1,4 +1,21 @@
-# IMPORTANT: Still in ALPHA, changes will be made and the documentation is incomplete!
+# Sumary
+
+- [Installation](#installation)
+- [Why use it?](#why-use-it)
+- [Usage](#usage)
+    - [Running IProfile](#running-iprofile)
+    - [Creating a new Profile](#creating-a-new-profile)
+        - [Initializing a Profile on your project](#initializing-a-profile-on-your-project)
+        - [Saving the Profile](#saving-the-profile)
+        - [Creating the Profile](#creating-the-profile)
+        - [Editing the startup files](#editing-the-startup-files)
+    - [Opening the IPython shell](#opening-the-ipython-shell)
+        - [Activating a Profile](#activating-a-profile)
+        - [Deactivating a Profile](#deactivating-a-profile)
+        - [Checking which Profile is active](#checking-which-profile-is-active)
+    - [Deleting Profiles](#deleting-profiles)
+        - [Removing only the IPython Profile](#removing-only-the-ipython-Profile)
+        - [Completely removing the profile](#completely-removing-the-profile)
 
 ## Installation
 
@@ -159,7 +176,7 @@ Once activated, all you got to do to open the shell with your profile settings i
 $ iprofile shell
 ``` 
 
-#### Deactivating the Profile
+#### Deactivating a Profile
 
 If you want to deactivate the profile, just run:
 
@@ -179,13 +196,10 @@ $ iprofile active
 
 You can delete your profile in two ways: 
 
-1. Removing only the IPython profile (keeping the profile on your project, but it will not be recognized by IPython).
-2. Completely removing the profile.
 
+#### Removing only the IPython Profile
 
-#### 1. Removing only the IPython Profile
-
-Specify the profile's name:
+Keeps the profile on your project, but it will not be recognized by IPython. Specify the profile's name:
 
 ```
 $ iprofile clear autoreload
@@ -206,7 +220,7 @@ IPython profile 'profile_potatoes_autoreload' successfully removed!
 Successfully cleared 1 profile.
 ```
 
-#### 2. Completely removing the profile
+#### Completely removing the profile
 
 Specify the profile's name:
 
