@@ -173,3 +173,61 @@ To see which profile is active, run:
 ```
 $ iprofile active
 ``` 
+
+### Deleting Profiles
+
+You can delete your profile in two ways: 
+
+1. Removing only the IPython profile (keeping the profile on your project, but it will not be recognized by IPython).
+2. Completely removing the profile.
+
+
+#### 1. Removing only the IPython Profile
+
+Specify the profile's name:
+
+```
+$ iprofile clear autoreload
+```
+
+If no name is specified, it will clear every Profile you have listed on your project (but it will prompt you first):
+
+```
+$ iprofile clear [--no-input]
+```
+
+###### Output (if --no-input wasn't set):
+
+```
+Are you sure you want to delete all your profiles? [y/N]: y
+Attempting to remove IPython profile at '/path/to/.ipython/profile_potatoes_autoreload/'...
+IPython profile 'profile_potatoes_autoreload' successfully removed!
+Successfully cleared 1 profile.
+```
+
+#### 2. Completely removing the profile
+
+Specify the profile's name:
+
+```
+$ iprofile delete autoreload
+```
+
+If no name is specified, it will delete every Profile you have listed on your project (but it will prompt you first):
+
+
+```
+$ iprofile delete [--no-input]
+```
+
+###### Output (if --no-input wasn't set):
+
+```
+Are you sure you want to delete all your profiles? [y/N]: y
+Attempting to remove IPython profile at '/path/to/.ipython/profile_potatoes_autoreload/'...
+IPython profile 'profile_potatoes_autoreload' successfully removed!
+Successfully cleared 1 profile.
+Attempting to remove profile at '/path/to/potatoes/.iprofiles/autoreload/'...
+Profile 'autoreload' successfully removed!
+Successfully deleted 1 profile.
+```
