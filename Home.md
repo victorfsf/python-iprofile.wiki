@@ -96,7 +96,7 @@ Profile path: '/path/to/potatoes/iprofiles/autoreload/'
 #### Saving the Profile
 
 ```
-$ iprofile save autoreload [--no-symlinks]
+$ iprofile save autoreload [--no-symlink]
 ```
 
 ###### Output:
@@ -107,7 +107,7 @@ IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
 
 
-[**] Saving files without symlinks... -> in case you set the --no-symlinks option
+[**] Saving files without symlinks... -> in case you set the --no-symlink option
 ```
 
 #### Creating the Profile
@@ -115,7 +115,7 @@ Profile saved!
 By Creating it, you can skip the `init` and `save` commands above.
 
 ```
-$ iprofile create autoreload [--no-symlinks]
+$ iprofile create autoreload [--no-symlink]
 ``` 
 
 ###### Output:
@@ -128,7 +128,7 @@ IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
 Profile saved!
 
 
-[**] Saving files without symlinks... -> in case you set the --no-symlinks option
+[**] Saving files without symlinks... -> in case you set the --no-symlink option
 ```
 
 #### Editing the startup files
