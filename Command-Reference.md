@@ -2,10 +2,11 @@
 
 - [IProfile Command List](#iprofile-command-list)
 - [Command: ACTIVATE](#command-activate)
+- [Command: ACTIVE](#command-active)
+- [Command: ADD](#command-add)
 - [Command: CREATE](#command-create)
 - [Command: DEACTIVATE](#command-deactivate)
 - [Command: DELETE](#command-delete)
-- [Command: INIT](#command-init)
 - [Command: LIST](#command-list)
 - [Command: SAVE](#command-save)
 - [Command: SHELL](#command-shell)
@@ -78,6 +79,32 @@ Options:
 
 ```
 $ iprofile active
+```
+
+***
+
+## Command: [ADD](#command-add)
+
+###### Description: Create a new profile without saving it on IPython's path.
+
+```
+Usage: iprofile add [OPTIONS] NAME
+
+  Create a new profile without saving it on IPython's path.
+
+Options:
+  --profile-dir PATH  Set the IPython profile path.
+  --help              Show this message and exit.
+```
+
+##### Examples:
+
+```
+$ iprofile add autoreload
+```
+
+```
+$ iprofile add autoreload --profile-dir="~/profiles/autoreload/"
 ```
 
 ***
@@ -186,32 +213,6 @@ $ iprofile delete autoreload
 
 ```
 $ iprofile delete --no-input
-```
-
-***
-
-## Command: [INIT](#command-init)
-
-###### Description: Create a new profile without saving it on IPython's path.
-
-```
-Usage: iprofile init [OPTIONS] NAME
-
-  Create a new profile without saving it on IPython's path.
-
-Options:
-  --profile-dir PATH  Set the IPython profile path.
-  --help              Show this message and exit.
-```
-
-##### Examples:
-
-```
-$ iprofile init autoreload
-```
-
-```
-$ iprofile init autoreload --profile-dir="~/profiles/autoreload/"
 ```
 
 ***
