@@ -5,7 +5,7 @@
 - [Usage](#usage)
     - [Running IProfile](#running-iprofile)
     - [Creating a new Profile](#creating-a-new-profile)
-        - [Initializing a Profile on your project](#initializing-a-profile-on-your-project)
+        - [Adding a Profile on your project](#adding-a-profile-on-your-project)
         - [Saving the Profile](#saving-the-profile)
         - [Creating the Profile](#creating-the-profile)
         - [Editing the startup files](#editing-the-startup-files)
@@ -46,7 +46,7 @@ $ iprofile [--help]
 ###### Output:
 
 ```
-Usage: iprofile [OPTIONS] COMMAND [ARGS]...
+Usage: -c [OPTIONS] COMMAND [ARGS]...
 
   IProfile CLI
 
@@ -59,15 +59,17 @@ Options:
 Commands:
   activate    Set the active profile for IPython.
   active      Show the active profile.
+  add         Create a new profile without saving it on IPython's path.
   clear       Remove the profile from IPython's path.
+  config      Create or change a configuration variable for IProfile.
   create      Create a new profile and save it on IPython's path.
   deactivate  Deactivate the active profile for IPython.
   delete      Completely delete the profile and its files.
-  init        Create a new profile without saving it on IPython's path.
+  django      Open a Django shell using IProfile.
+  init        Initialize IProfile.
   list        Show a list of all profiles.
   save        Save changes to IPython's path.
   shell       Open IPython with a given profile name (or the active profile).
-
 ```
 
 ## Creating a new Profile
@@ -78,12 +80,12 @@ There are three ways to create a profile:
 - Creating it without symlinks (so every change on existing files needs to be [saved](#saving-the-profile).
 - Creating it with symlinks (so every change on existing files will be saved automatically).
 
-#### Initializing a Profile on your project
+#### Adding a Profile on your project
 
 Let's consider a project named `potatoes` and I want to create a new profile to activate the IPython's `%autoreload` config.
 
 ```
-$ iprofile init autoreload
+$ iprofile add autoreload
 ```
 
 ###### Output:
@@ -112,7 +114,7 @@ Profile saved!
 
 #### Creating the Profile
 
-By Creating it, you can skip the `init` and `save` commands above.
+By Creating it, you can skip the `add` and `save` commands above.
 
 ```
 $ iprofile create autoreload [--no-symlink]
@@ -152,7 +154,7 @@ The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the on
 %autoreload 2
 ```
 
-Remember to [save](#saving-the-profile) the profile if you used the `init` command or didn't create symlinks. 
+Remember to [save](#saving-the-profile) the profile if you used the `add` command or didn't create symlinks. 
 
 You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
 
