@@ -148,7 +148,8 @@ Usage: iprofile config [OPTIONS] NAME VALUE
   Create or change a configuration variable for IProfile.
 
 Options:
-  --help  Show this message and exit.
+  --profile TEXT  Set a profile to apply the config.
+  --help          Show this message and exit.
 ```
 
 ##### Examples:
@@ -162,7 +163,7 @@ $ iprofile config project_path custom/path/my_profiles/
 ```
 
 ```
-$ iprofile config active_profile autoreload
+$ iprofile config profile_dir ~/profiles/profile_autoreload/ --profile autoreload
 ```
 
 ***
