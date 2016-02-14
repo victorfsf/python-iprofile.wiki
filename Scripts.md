@@ -32,15 +32,13 @@ This script will import every model inside your Django project.
 
 ## IPython Scripts
 
-IPython magic scripts can only be loaded by using the `magic` command.
-
-### Script: [autoreload](#script-autoreload)
+IPython magic scripts can only be loaded by using the `magic` command:
 
 ```
 $ iprofile PROFILE SCRIPT [FILENAME]
 ```
 
-###### Example:
+### Script: [autoreload](#script-autoreload)
 
 ```
 $ iprofile magic my_profile autoreload 00_autoreload
