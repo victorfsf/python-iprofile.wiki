@@ -10,7 +10,7 @@ Below are the two types of configuration files. The `iprofile.yml` file is the g
 
 ## File: [iprofile.yml](#file-iprofile-yml)
 
-##### Default:
+#### Default:
 
 ```yaml
 # Sets the project name. 
