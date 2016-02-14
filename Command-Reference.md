@@ -16,10 +16,10 @@
 
 ***
 
-## IProfile Command List:
+## IProfile Command List
 
 ```
-Usage: -c [OPTIONS] COMMAND [ARGS]...
+Usage: iprofile [OPTIONS] COMMAND [ARGS]...
 
   IProfile CLI
 
