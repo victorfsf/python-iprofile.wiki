@@ -221,6 +221,8 @@ $ iprofile shell . -- --confirm-exit
 
 #### Using the Django shell
 
+*Only works with Django 1.7 or greater.*
+
 You can also open a Django shell by setting the `DJANGO_SETTINGS_MODULE` config on `iprofile.yml`:
 
 ```
