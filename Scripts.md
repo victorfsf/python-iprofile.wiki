@@ -11,7 +11,7 @@ IProfile comes with a module for pre-made scripts that can be imported in a star
 
 ## Python Scripts
 
-# Importing all Django models
+### Importing all Django models
 
 Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the following code:
 
