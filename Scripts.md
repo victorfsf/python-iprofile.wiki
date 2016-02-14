@@ -1,1 +1,26 @@
-#TODO
+# Sumary
+
+- [Pre-made Scripts](#scripts)
+    - [Importing all Django models](#importing-all-django-models)
+
+# Pre-made Scripts
+
+IProfile comes with a module for pre-made scripts that can be imported in a startup script, then loaded. *Sadly, there's only one script right now.*
+
+**NOTE:** IPython recognizes the magic attribute `__builtin__` in every Python version. It refers to the IPython shell itself.
+
+## Importing all Django models
+
+Open a startup script, like `01_imports.py`, then paste the following code into it:
+
+```python
+
+from iprofile.scripts.django import all_models
+
+all_models.load(__builtin__)
+
+```
+
+This script will import every model inside your Django project.
+
+***
