@@ -336,7 +336,7 @@ $ iprofile list --show-only paths
 
 # Pre-made Scripts
 
-IProfile comes with a module for pre-made scripts that can be imported to a startup script, then loaded. *Sadly, there's only one script right now.*
+IProfile comes with a module for pre-made scripts that can be imported in a startup script, then loaded. *Sadly, there's only one script right now.*
 
 **NOTE:** IPython recognizes the magic attribute `__builtin__` in every python version. It refers to the IPython shell itself.
 
