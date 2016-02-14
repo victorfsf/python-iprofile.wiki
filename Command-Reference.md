@@ -138,6 +138,35 @@ $ iprofile clear --no-input
 
 ***
 
+## Command: [CONFIG](#command-config)
+
+###### Description: Create or change a configuration variable for IProfile.
+
+```
+Usage: iprofile config [OPTIONS] NAME VALUE
+
+  Create or change a configuration variable for IProfile.
+
+Options:
+  --help  Show this message and exit.
+```
+
+##### Examples:
+
+```
+$ iprofile config django myproject.settings
+```
+
+```
+$ iprofile config project_path custom/path/my_profiles/
+```
+
+```
+$ iprofile config active_profile autoreload
+```
+
+***
+
 ## Command: [CREATE](#command-create)
 
 ###### Description: Create a new profile and save it on IPython's path.
@@ -254,6 +283,32 @@ $ iprofile django --settings custom.settings
 
 ```
 $ iprofile django autoreload --settings custom.settings -- --log-level=DEBUG
+```
+
+***
+
+## Command: [INIT](#command-init)
+
+###### Description: Initialize IProfile.
+
+```
+Usage: iprofile init [OPTIONS] [PATH]
+
+  Initialize IProfile.
+
+Options:
+  --help  Show this message and exit.
+
+```
+
+##### Examples:
+
+```
+$ iprofile init my_profiles
+```
+
+```
+$ iprofile init
 ```
 
 ***
