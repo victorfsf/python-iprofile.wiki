@@ -28,3 +28,11 @@ This script will import every model inside your Django project.
 ***
 
 ## IPython Scripts
+
+IPython scripts can only be loaded by using the `load` command.
+
+### Autoreload
+
+```
+$ iprofile load my_profile 00_autoreload autoreload
+```
