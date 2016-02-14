@@ -69,6 +69,7 @@ Commands:
   django      Open a Django shell using IProfile.
   init        Initialize IProfile.
   list        Show a list of all profiles.
+  magic       Load a IPython magic script.
   save        Save changes to IPython's path.
   shell       Open IPython with a given profile name (or the active profile).
 ```
