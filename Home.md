@@ -14,6 +14,7 @@
         - [Deactivating a Profile](#deactivating-a-profile)
         - [Checking which Profile is active](#checking-which-profile-is-active)
         - [Using IPython Options](#using-ipython-options)
+        - [Using the Django shell](#using-the-django-shell)
     - [Deleting Profiles](#deleting-profiles)
         - [Removing only the IPython Profile](#removing-only-the-ipython-profile)
         - [Completely removing the profile](#completely-removing-the-profile)
@@ -215,6 +216,22 @@ $ iprofile shell autoreload -- --no-autoindent --log-level=DEBUG
 ```
 $ iprofile shell . -- --confirm-exit
 ```
+
+#### Using the Django shell
+
+You can also open a Django shell by setting the DJANGO_SETTINGS_MODULE config on iprofile.yml:
+
+```
+$ iprofile config django path.to.settings
+```
+
+After that, just run:
+
+```
+$ iprofile django autoreload
+```
+
+The Django shell command works exactly like the normal shell, so everything said on this [topic](#opening-ipython-shell) also applies to it.
 
 ## Deleting Profiles
 
