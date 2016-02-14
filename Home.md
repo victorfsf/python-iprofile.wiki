@@ -338,7 +338,7 @@ $ iprofile list --show-only paths
 
 IProfile comes with a module for pre-made scripts that can be imported in a startup script, then loaded. *Sadly, there's only one script right now.*
 
-**NOTE:** IPython recognizes the magic attribute `__builtin__` in every python version. It refers to the IPython shell itself.
+**NOTE:** IPython recognizes the magic attribute `__builtin__` in every Python version. It refers to the IPython shell itself.
 
 ## Importing all Django models
 
