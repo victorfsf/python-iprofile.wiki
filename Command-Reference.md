@@ -220,6 +220,44 @@ $ iprofile delete --no-input
 
 ***
 
+## Command: [DJANGO](#command-django)
+
+###### Description: Open a Django shell using IProfile.
+
+```
+Usage: iprofile django [OPTIONS] [NAME] [IPYTHON_OPTIONS]...
+
+  Open a Django shell using IProfile.
+
+Options:
+  --settings TEXT  Set an alternative Django settings module.
+  --help           Show this message and exit.
+```
+
+##### Examples:
+
+```
+$ iprofile django . -- --no-autoindent --log-level=DEBUG
+```
+
+```
+$ iprofile django autoreload -- --no-autoindent
+```
+
+```
+$ iprofile django
+```
+
+```
+$ iprofile django --settings custom.settings
+```
+
+```
+$ iprofile django autoreload --settings custom.settings -- --log-level=DEBUG
+```
+
+***
+
 ## Command: [LIST](#command-list)
 
 ###### Description: Show a list of all profiles.
