@@ -10,3 +10,7 @@
 - Added a new command: [MAGIC](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-magic).
 - Added a new scripts section: [IPython scripts](https://github.com/victorfsf/python-iprofile/wiki/Scripts#ipython-scripts)
 - Added a new IPython script: [autoreload](https://github.com/victorfsf/python-iprofile/wiki/Scripts#script-autoreload)
+
+***
+
+### [^ Back to Top ^](#)
