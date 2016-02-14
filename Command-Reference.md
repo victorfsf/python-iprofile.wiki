@@ -354,7 +354,7 @@ $ iprofile list --show-only paths
 ###### Description: Load a IPython magic script.
 
 ```
-Usage: -c magic [OPTIONS] PROFILE SCRIPT [FILENAME]
+Usage: iprofile magic [OPTIONS] PROFILE SCRIPT [FILENAME]
 
   Load a IPython magic script.
 
