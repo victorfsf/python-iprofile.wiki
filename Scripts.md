@@ -35,25 +35,15 @@ This script will import every model inside your Django project.
 IPython magic scripts can only be loaded by using the `magic` command:
 
 ```
-$ iprofile PROFILE SCRIPT [FILENAME]
+$ iprofile PROFILE SCRIPT [FILENAME (without extension)]
 ```
 
 ### Script: [autoreload](#script-autoreload)
 
-```
-$ iprofile magic my_profile autoreload 00_autoreload
-```
-
-```
-$ iprofile magic . autoreload 00_autoreload
-```
+Adds the IPython's `%autoreload` module to a startup `*.ipy` file.
 
 ```
 $ iprofile magic my_profile autoreload
-```
-
-```
-$ iprofile magic . autoreload
 ```
 
 ***
