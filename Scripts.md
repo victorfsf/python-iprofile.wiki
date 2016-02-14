@@ -1,7 +1,10 @@
 # Sumary
 
 - [Pre-made Scripts](#scripts)
-    - [Importing all Django models](#importing-all-django-models)
+    - [Python Scripts](#python-scripts)
+        - [Importing all Django models](#importing-all-django-models)
+    - [IPython Scripts](#ipython-scripts)
+        - [Script: autoreload](#script-autoreload)
 
 # Pre-made Scripts
 
@@ -31,7 +34,7 @@ This script will import every model inside your Django project.
 
 IPython scripts can only be loaded by using the `load` command.
 
-### Autoreload
+### Script: [autoreload](#script-autoreload)
 
 ```
 $ iprofile load my_profile 00_autoreload autoreload
