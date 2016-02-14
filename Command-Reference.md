@@ -11,6 +11,7 @@
 - [Command: DJANGO](#command-django)
 - [Command: INIT](#command-init)
 - [Command: LIST](#command-list)
+- [Command: MAGIC](#command-magic)
 - [Command: SAVE](#command-save)
 - [Command: SHELL](#command-shell)
 
@@ -347,6 +348,34 @@ $ iprofile list --show-only paths
 
 ***
 
+## Command: [MAGIC](#command-magic)
+
+###### Description: Load a IPython magic script.
+
+```
+Usage: -c magic [OPTIONS] PROFILE SCRIPT [FILENAME]
+
+  Load a IPython magic script.
+
+Options:
+  --help  Show this message and exit.
+```
+
+##### Examples:
+
+```
+$ iprofile magic my_profile autoreload 00_autoreload
+```
+
+```
+$ iprofile magic . autoreload 00_autoreload
+```
+
+```
+$ iprofile magic my_profile autoreload
+```
+
+***
 ## Command: [SAVE](#command-save)
 
 ###### Description: Save changes to IPython's path.
