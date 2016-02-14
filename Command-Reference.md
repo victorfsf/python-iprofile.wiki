@@ -166,7 +166,7 @@ $ iprofile config project_path custom/path/my_profiles/
 ```
 
 ```
-$ iprofile config ipython_path ~/profiles/profile_autoreload/ --profile autoreload
+$ iprofile config ipython_path ~/profile_autoreload/ --profile autoreload
 ```
 
 ***
