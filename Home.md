@@ -219,7 +219,7 @@ $ iprofile shell . -- --confirm-exit
 
 #### Using the Django shell
 
-You can also open a Django shell by setting the DJANGO_SETTINGS_MODULE config on iprofile.yml:
+You can also open a Django shell by setting the `DJANGO_SETTINGS_MODULE` config on `iprofile.yml`:
 
 ```
 $ iprofile config django path.to.settings
