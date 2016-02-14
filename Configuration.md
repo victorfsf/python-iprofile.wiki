@@ -13,7 +13,7 @@ Below are the two types of configuration files. The `iprofile.yml` file is the g
 You can set new variables values to this file by running:
 
 ```
-$ profile config my_variable my_variable_value
+$ iprofile config my_variable my_variable_value
 ```
 
 Obviously, they'll only serve a purpose if IProfile needs then.
@@ -45,7 +45,7 @@ active_profile: my-profile
 You can set new variables values to this file by running:
 
 ```
-$ profile config my_variable my_variable_value --profile my-profile
+$ iprofile config my_variable my_variable_value --profile my-profile
 ```
 
 Obviously, they'll only serve a purpose if IProfile needs then.
