@@ -44,6 +44,18 @@ $ iprofile PROFILE SCRIPT [FILENAME]
 $ iprofile magic my_profile autoreload 00_autoreload
 ```
 
+```
+$ iprofile magic . autoreload 00_autoreload
+```
+
+```
+$ iprofile magic my_profile autoreload
+```
+
+```
+$ iprofile magic . autoreload
+```
+
 ***
 
 ### [^ Back to Top ^](#)
