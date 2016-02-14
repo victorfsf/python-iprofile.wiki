@@ -32,11 +32,14 @@ Options:
 Commands:
   activate    Set the active profile for IPython.
   active      Show the active profile.
+  add         Create a new profile without saving it on IPython's path.
   clear       Remove the profile from IPython's path.
+  config      Create or change a configuration variable for IProfile.
   create      Create a new profile and save it on IPython's path.
   deactivate  Deactivate the active profile for IPython.
   delete      Completely delete the profile and its files.
-  init        Create a new profile without saving it on IPython's path.
+  django      Open a Django shell using IProfile.
+  init        Initialize IProfile.
   list        Show a list of all profiles.
   save        Save changes to IPython's path.
   shell       Open IPython with a given profile name (or the active profile).
