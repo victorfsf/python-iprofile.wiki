@@ -37,7 +37,13 @@ IPython magic scripts can only be loaded by using the `magic` command.
 ### Script: [autoreload](#script-autoreload)
 
 ```
-$ iprofile magic my_profile 00_autoreload autoreload
+$ iprofile PROFILE SCRIPT [FILENAME]
+```
+
+###### Example:
+
+```
+$ iprofile magic my_profile autoreload 00_autoreload
 ```
 
 ***
