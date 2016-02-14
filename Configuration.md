@@ -33,3 +33,10 @@ active_profile: my-profile
 ```
 
 ## File: [settings.yml](#file-settings-yml)
+
+#### Variables:
+
+```yaml
+# The IPython profile's path
+ipython_path: /path/to/.ipython/profile_my_project_folder_my-profile
+```
