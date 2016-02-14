@@ -10,6 +10,14 @@ Below are the two types of configuration files. The `iprofile.yml` file is the g
 
 ## File: [iprofile.yml](#file-iprofile-yml)
 
+You can set new variables values to this file by running:
+
+```
+$ profile config my_variable my_variable_value
+```
+
+Obviously, they'll only serve a purpose if IProfile needs then.
+
 #### Default:
 
 ```yaml
@@ -33,6 +41,14 @@ active_profile: my-profile
 ```
 
 ## File: [settings.yml](#file-settings-yml)
+
+You can set new variables values to this file by running:
+
+```
+$ profile config my_variable my_variable_value --profile my-profile
+```
+
+Obviously, they'll only serve a purpose if IProfile needs then.
 
 #### Variables:
 
