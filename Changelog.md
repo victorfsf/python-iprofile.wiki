@@ -5,6 +5,13 @@
 
 # Development Status: [BETA](#development-status-beta)
 
+## v0.2.1
+
+- Fixed bug with the `init` command, where you couldn't initialize IProfile without setting the `--name` option.
+- Removed `ipython_dir` from `iprofile.yml` and set it as an attribute of `iprofile.models.config.GlobalConfig`.
+
+***
+
 ## v0.2.0
 
 - Added a new command: [MAGIC](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-magic).
