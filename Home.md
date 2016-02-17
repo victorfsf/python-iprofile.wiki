@@ -234,6 +234,12 @@ After that, just run:
 $ iprofile django autoreload
 ```
 
+Or, for another settings:
+
+```
+$ iprofile django autoreload --settings path.to.another.settings
+```
+
 The Django shell command works exactly like the normal shell, so everything said on this [topic](#opening-ipython-shell) also applies to it.
 
 ## Deleting Profiles
