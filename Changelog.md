@@ -16,9 +16,9 @@
 
 ## v0.2.0
 
-- Added a new command: [MAGIC](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-magic).
-- Added a new scripts section: [IPython scripts](https://github.com/victorfsf/python-iprofile/wiki/Scripts#ipython-scripts)
-- Added a new IPython script: [autoreload](https://github.com/victorfsf/python-iprofile/wiki/Scripts#script-autoreload)
+- Added a new command: [MAGIC](https://github.com/victorfsf/python-iprofile/blob/master/docs/commands.md#command-magic).
+- Added a new scripts section: [IPython scripts](https://github.com/victorfsf/python-iprofile/blob/master/docs/scripts.md#ipython-scripts)
+- Added a new IPython script: [autoreload](https://github.com/victorfsf/python-iprofile/blob/master/docs/scripts.md#script-autoreload)
 
 ***
 
