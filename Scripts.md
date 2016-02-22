@@ -32,7 +32,7 @@ This script will import every model inside your Django project.
 
 # IPython Magic Scripts
 
-Check out the IPython's [built-in magic commands](#) page.
+Check out the IPython's [built-in magic commands](https://ipython.readthedocs.org/en/stable/interactive/magics.html) page.
 
 ***
 ### [^ Back to Top ^](#)
