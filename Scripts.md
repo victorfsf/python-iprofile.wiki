@@ -5,7 +5,7 @@
 # Sumary
 
 - [Pre-made Scripts](#scripts)
-        - [Importing all Django models](#importing-all-django-models)
+    - [Importing all Django models](#importing-all-django-models)
 - [IPython Magic Scripts](#ipython-magic-scripts)
 
 # Pre-made Scripts
