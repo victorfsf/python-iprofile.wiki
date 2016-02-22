@@ -9,9 +9,6 @@
 - [Usage](#usage)
     - [Running IProfile](#running-iprofile)
     - [Creating a new Profile](#creating-a-new-profile)
-        - [Adding a Profile on your project](#adding-a-profile-on-your-project)
-        - [Saving the Profile](#saving-the-profile)
-        - [Creating the Profile](#creating-the-profile)
         - [Editing the startup files](#editing-the-startup-files)
     - [Opening IPython shell](#opening-ipython-shell)
         - [Activating a Profile](#activating-a-profile)
@@ -20,8 +17,6 @@
         - [Using IPython Options](#using-ipython-options)
         - [Using the Django shell](#using-the-django-shell)
     - [Deleting Profiles](#deleting-profiles)
-        - [Removing only the IPython Profile](#removing-only-the-ipython-profile)
-        - [Completely removing the profile](#completely-removing-the-profile)
     - [Listing Profiles](#listing-profiles)
 
 ## Installation
