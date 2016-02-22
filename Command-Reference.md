@@ -236,7 +236,6 @@ Usage: iprofile gitignore [OPTIONS]
 
 Options:
   --help  Show this message and exit.
-
 ```
 
 ##### Example:
