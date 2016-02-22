@@ -31,7 +31,7 @@ $ pip install python-iprofile
 
 - IProfile will provide you with a portable way of creating and managing your IPython profiles: instead of importing everything via `%cpaste` or line by line, all you need to do is create a profile, edit it with your scripts/configurations and run it by using the provided CLI.
 
-- **IProfiles can be shared in your repository**, since they are part of the project, so contributors can simply use the profiles you created.
+- **IProfiles can be a part of your project**, so contributors can simply use the profiles you created.
 
 - If you use Django, you can easily set up a profile to run with the [django shell](#using-the-django-shell).
 
