@@ -1,9 +1,9 @@
 # Sumary
 
 - [Development Status: BETA](#development-status-beta)
-    - [v0.3.0](#v0.3.0)
-    - [v0.2.1](#v0.2.1)
-    - [v0.2.0](#v0.2.0)
+    - [v0.3.0](#v030)
+    - [v0.2.1](#v021)
+    - [v0.2.0](#v020)
 
 # Development Status: [BETA](#development-status-beta)
 
