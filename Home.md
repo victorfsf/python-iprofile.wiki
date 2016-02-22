@@ -29,9 +29,13 @@ $ pip install python-iprofile
 
 ## Why use it?
 
-- IProfile will provide you with a portable way of creating and managing your IPython profiles: instead of importing everything via `%cpaste` or line by line, all you need to do is create, edit it with your configurations and run your profile by using the provided CLI. Profiles are a IPython built-in feature.
+- IProfile will provide you with a portable way of creating and managing your IPython profiles: instead of importing everything via `%cpaste` or line by line, all you need to do is create a profile, edit it with your scripts/configurations and run it by using the provided CLI.
 
-- The profiles you create will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-the-ipython-shell).
+- Profiles can easily be shared, like they are part of the project, so contributors can simply use the profiles you created for the project.
+
+- If you use Django, you can easily set up a profile to run with the [django shell](#using-the-django-shell).
+
+- **Simple setup and configuration:** the profiles you create will show in your project's directory. Just edit or add files to your profiles' `startup` folder and then run the [shell](#opening-the-ipython-shell).
 
 # Usage
 
