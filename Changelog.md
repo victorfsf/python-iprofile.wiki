@@ -7,6 +7,16 @@
 
 # Development Status: [BETA](#development-status-beta)
 
+## v0.3.0
+
+- Reworked the whole project: new structure, lot's of refactoring.
+- Deprecated commands: 
+    - `clear`
+    - `save`
+    - `magic`
+    - `add`
+- Added a new command:
+    - [`gitignore`](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-gitignore)
 ## v0.2.1
 
 - Fixed bug with the `init` command, where you couldn't initialize IProfile without setting the `--name` option.
