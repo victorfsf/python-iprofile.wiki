@@ -1,3 +1,7 @@
+# Version
+
+**This document is for IProfile v0.3.0+.** For v0.2.1, check this [directory](https://github.com/victorfsf/python-iprofile/tree/0.2.1/docs).
+
 # Sumary
 
 - [Installation](#installation)
@@ -30,9 +34,9 @@ $ pip install python-iprofile
 
 ## Why use it?
 
-- IProfile will provide you with a portable way of creating and managing your IPython profiles startup scripts: instead of importing everything via `%cpaste` or line by line, all you need to do is create, edit it with your configurations and run your profile by using the provided CLI.
+- IProfile will provide you with a portable way of creating and managing your IPython profiles: instead of importing everything via `%cpaste` or line by line, all you need to do is create, edit it with your configurations and run your profile by using the provided CLI. Profiles are a IPython built-in feature.
 
-- The profiles you created will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-the-ipython-shell).
+- The profiles you create will show up in your project's directory, as a part of it. Just edit or add files to your profiles and then run the [shell](#opening-the-ipython-shell).
 
 # Usage
 
@@ -47,7 +51,7 @@ $ iprofile [--help]
 ###### Output:
 
 ```
-Usage: -c [OPTIONS] COMMAND [ARGS]...
+Usage: iprofile [OPTIONS] COMMAND [ARGS]...
 
   IProfile CLI
 
@@ -58,82 +62,56 @@ Options:
   --help     Show this message and exit.
 
 Commands:
-  activate    Set the active profile for IPython.
+  activate    Set the active profile.
   active      Show the active profile.
-  add         Create a new profile without saving it on IPython's path.
-  clear       Remove the profile from IPython's path.
-  config      Create or change a configuration variable for IProfile.
-  create      Create a new profile and save it on IPython's path.
-  deactivate  Deactivate the active profile for IPython.
+  config      Create or change a settings variable for IProfile.
+  create      Create a new profile.
+  deactivate  Deactivate the active profile.
   delete      Completely delete the profile and its files.
   django      Open a Django shell using IProfile.
+  gitignore   Add a default .gitignore file inside your iprofiles path.
   init        Initialize IProfile.
   list        Show a list of all profiles.
-  magic       Load a IPython magic script.
-  save        Save changes to IPython's path.
   shell       Open IPython with a given profile name (or the active profile).
+```
+
+## Initializing IProfile
+
+First, let's create our `iprofile.yml` file, by running:
+
+```
+$ iprofile init
+```
+
+You can also set a custom path for your profiles:
+
+```
+$ iprofile init --path custom/path/for/my/profiles/
+```
+
+###### Output:
+
+```
+Successfully initialized IProfile at 'iprofiles'.
 ```
 
 ## Creating a new Profile
 
-There are three ways to create a profile:
-
-- Initializing it on your project, locally (without sending it to IPython's folder).
-- Creating it without symlinks (so every change on existing files needs to be [saved](#saving-the-profile).
-- Creating it with symlinks (so every change on existing files will be saved automatically).
-
-#### Adding a Profile on your project
-
 Let's consider a project named `potatoes` and I want to create a new profile to activate the IPython's `%autoreload` config.
 
 ```
-$ iprofile add autoreload
+$ iprofile create autoreload
 ```
 
 ###### Output:
 
 ```
+[IProfileCreate] Generating default config file: u'/path/to/potatoes/iprofiles/autoreload/'
 Created a new Profile 'autoreload'!
-Profile path: '/path/to/potatoes/iprofiles/autoreload/'
+Profile 'autoreload' successfully activated!
 ```
 
-#### Saving the Profile
-
-```
-$ iprofile save autoreload [--no-symlink]
-```
-
-###### Output:
-
-```
-Saving files as symlinks... **
-IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
-Profile saved!
-
-
-[**] Saving files without symlinks... -> in case you set the --no-symlink option
-```
-
-#### Creating the Profile
-
-By Creating it, you can skip the `add` and `save` commands above.
-
-```
-$ iprofile create autoreload [--no-symlink]
-``` 
-
-###### Output:
-
-```
-Created a new Profile 'autoreload'!
-Profile path: '/path/to/potatoes/iprofiles/autoreload/'
-Saving files as symlinks... **
-IPython path: '/path/to/.ipython/profile_potatoes_autoreload/'
-Profile saved!
-
-
-[**] Saving files without symlinks... -> in case you set the --no-symlink option
-```
+If this was your first profile, IProfile will automatically activate it (in other words, it will set it as the default profile).
 
 #### Editing the startup files
 
@@ -145,7 +123,7 @@ iprofiles
     ├── ipython_config.py
     └── startup
         ├── 00_config.ipy
-        ├── 01_imports.py
+        ├── 01_scripts.py
         └── README
 ```
 
@@ -156,9 +134,7 @@ The `*.py` and `*.ipy` files are empty by default, so you'll need to edit the on
 %autoreload 2
 ```
 
-Remember to [save](#saving-the-profile) the profile if you used the `add` command or didn't create symlinks. 
-
-You can also add new files to the `startup` folder, but you'll need to run the `save` command everytime a file is created, edited or renamed **and you didn't create symlinks**. If the symlinks were created, everything that's inside the `startup` folder will automatically update after any change.
+You can also add new files to the `startup` folder, just have in mind that IPython will execute them in a numerical/alphabetical order.
 
 ## Opening IPython shell
 
@@ -220,9 +196,9 @@ $ iprofile shell . -- --confirm-exit
 
 #### Using the Django shell
 
-*Only works with Django 1.7 or greater.*
+*Only tested with Django 1.7 or greater.*
 
-You can also open a Django shell by setting the `DJANGO_SETTINGS_MODULE` config on `iprofile.yml`:
+You can also open a Django shell by setting the `django` config on `iprofile.yml`:
 
 ```
 $ iprofile config django path.to.settings
@@ -234,52 +210,23 @@ After that, just run:
 $ iprofile django autoreload
 ```
 
-Or, for another settings:
+Or, for custom settings:
 
 ```
-$ iprofile django autoreload --settings path.to.another.settings
+$ iprofile django autoreload --settings path.to.custom.settings
 ```
 
 The Django shell command works exactly like the normal shell, so everything said on this [topic](#opening-ipython-shell) also applies to it.
 
 ## Deleting Profiles
 
-You can delete your profile in two ways: 
-
-
-#### Removing only the IPython Profile
-
-Keeps the profile on your project, but it will not be recognized by IPython. Specify the profile's name:
+The `delete` command will prompt you before deleting anything.
 
 ```
-$ iprofile clear autoreload
+$ iprofile delete autoreload [--no-input]
 ```
 
-If no name is specified, it will clear every Profile you have listed on your project (but it will prompt you first):
-
-```
-$ iprofile clear [--no-input]
-```
-
-###### Output:
-
-```
-Are you sure you want to delete all your profiles? [y/N]: y
-Attempting to remove IPython profile at '/path/to/.ipython/profile_potatoes_autoreload/'...
-IPython profile 'profile_potatoes_autoreload' successfully removed!
-Successfully cleared 1 profile.
-```
-
-#### Completely removing the profile
-
-Specify the profile's name:
-
-```
-$ iprofile delete autoreload
-```
-
-If no name is specified, it will delete every Profile you have listed on your project (but it will prompt you first):
-
+If no name is specified, it will remove every Profile you have listed on your project:
 
 ```
 $ iprofile delete [--no-input]
@@ -289,11 +236,8 @@ $ iprofile delete [--no-input]
 
 ```
 Are you sure you want to delete all your profiles? [y/N]: y
-Attempting to remove IPython profile at '/path/to/.ipython/profile_potatoes_autoreload/'...
-IPython profile 'profile_potatoes_autoreload' successfully removed!
-Successfully cleared 1 profile.
-Attempting to remove profile at '/path/to/potatoes/iprofiles/autoreload/'...
-Profile 'autoreload' successfully removed!
+Profile 'autoreload' successfully deleted!
+
 Successfully deleted 1 profile.
 ```
 
@@ -309,34 +253,19 @@ $ iprofile list
 
 ```
 1 profile was found:
-
-Name: autoreload
-IPython profile path:	/path/to/.ipython/profile_potatoes_autoreload
-Project profile path:	/path/to/potatoes/iprofiles/autoreload
+autoreload
 ```
 
 If you just want the profiles **names**, then run:
 
 ```
-$ iprofile list --show-only names
+$ iprofile list --names-only
 ```
 
 ###### Output:
 
 ```
 autoreload
-```
-
-If you just want the profiles **paths**, then run:
-
-```
-$ iprofile list --show-only paths
-```
-
-###### Output:
-
-```
-/path/to/.ipython/profile_potatoes_autoreload
 ```
 
 ***
