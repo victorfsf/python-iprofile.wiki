@@ -35,7 +35,7 @@ $ pip install python-iprofile
 
 - If you use Django, you can easily set up a profile to run with the [django shell](#using-the-django-shell).
 
-- **Simple setup and configuration:** the profiles you create will show in your project's directory. Just edit or add files to your profiles' `startup` folder and then run the [shell](#opening-the-ipython-shell).
+- **Simple setup and configuration:** the profiles you create will show in your project's directory. Just edit or add files to your profiles' `startup` folder and then run the [shell](#opening-ipython-shell).
 
 # Usage
 
