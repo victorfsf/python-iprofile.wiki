@@ -9,13 +9,13 @@
 
 ## v0.3.0
 
-- Reworked the whole project: new structure, lot's of refactoring.
+- Reworked the whole project: new structure, lots of refactoring.
+- Added a new command: [`gitignore`](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-gitignore)
 - Deprecated commands: 
     - `clear`
     - `save`
     - `magic`
     - `add`
-- Added a new command: [`gitignore`](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-gitignore)
 
 ## v0.2.1
 
