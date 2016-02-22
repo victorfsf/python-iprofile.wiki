@@ -1,3 +1,7 @@
+# Version
+
+**This document is for IProfile v0.3.0+.** For v0.2.1, check this [directory](https://github.com/victorfsf/python-iprofile/tree/0.2.1/docs).
+
 # Sumary
 
 - [Pre-made Scripts](#scripts)
@@ -28,7 +32,7 @@ This script will import every model inside your Django project.
 
 # IPython Magic Scripts
 
-Check out the IPython's [built-in magic commands](https://ipython-extensions.readthedocs.org/en/latest/magics.html) page.
+Check out the IPython's [built-in magic commands](#) page.
 
 ***
 ### [^ Back to Top ^](#)
