@@ -3,16 +3,14 @@
 - [IProfile Command List](#iprofile-command-list)
 - [Command: ACTIVATE](#command-activate)
 - [Command: ACTIVE](#command-active)
-- [Command: ADD](#command-add)
 - [Command: CONFIG](#command-config)
 - [Command: CREATE](#command-create)
 - [Command: DEACTIVATE](#command-deactivate)
 - [Command: DELETE](#command-delete)
 - [Command: DJANGO](#command-django)
+- [Command: GITIGNORE](#command-gitignore)
 - [Command: INIT](#command-init)
 - [Command: LIST](#command-list)
-- [Command: MAGIC](#command-magic)
-- [Command: SAVE](#command-save)
 - [Command: SHELL](#command-shell)
 
 ***
@@ -31,19 +29,16 @@ Options:
   --help     Show this message and exit.
 
 Commands:
-  activate    Set the active profile for IPython.
+  activate    Set the active profile.
   active      Show the active profile.
-  add         Create a new profile without saving it on IPython's path.
-  clear       Remove the profile from IPython's path.
-  config      Create or change a configuration variable for IProfile.
-  create      Create a new profile and save it on IPython's path.
-  deactivate  Deactivate the active profile for IPython.
+  config      Create or change a settings variable for IProfile.
+  create      Create a new profile.
+  deactivate  Deactivate the active profile.
   delete      Completely delete the profile and its files.
   django      Open a Django shell using IProfile.
+  gitignore   Add a default .gitignore file inside your iprofiles path.
   init        Initialize IProfile.
   list        Show a list of all profiles.
-  magic       Load a IPython magic script.
-  save        Save changes to IPython's path.
   shell       Open IPython with a given profile name (or the active profile).
 ```
 
@@ -51,12 +46,12 @@ Commands:
 
 ## Command: [ACTIVATE](#command-activate)
 
-###### Description: Set the active profile for IPython.
+###### Description: Set the active profile.
 
 ```
 Usage: iprofile activate [OPTIONS] NAME
 
-  Set the active profile for IPython.
+  Set the active profile.
 
 Options:
   --help  Show this message and exit.
@@ -91,69 +86,16 @@ $ iprofile active
 
 ***
 
-## Command: [ADD](#command-add)
-
-###### Description: Create a new profile without saving it on IPython's path.
-
-```
-Usage: iprofile add [OPTIONS] NAME
-
-  Create a new profile without saving it on IPython's path.
-
-Options:
-  --profile-dir PATH  Set the IPython profile path.
-  --help              Show this message and exit.
-```
-
-##### Examples:
-
-```
-$ iprofile add autoreload
-```
-
-```
-$ iprofile add autoreload --profile-dir="~/profiles/autoreload/"
-```
-
-***
-
-## Command: [CLEAR](#command-clear)
-
-###### Description: Remove the profile from IPython's path.
-
-```
-Usage: iprofile clear [OPTIONS] [NAME]
-
-  Remove the profile from IPython's path.
-
-Options:
-  --no-input  Take no input from the command.
-  --help      Show this message and exit.
-```
-
-##### Examples:
-
-```
-$ iprofile clear autoreload
-```
-
-```
-$ iprofile clear --no-input
-```
-
-***
-
 ## Command: [CONFIG](#command-config)
 
-###### Description: Create or change a configuration variable for IProfile.
+###### Description: Create or change a settings variable for IProfile.
 
 ```
 Usage: iprofile config [OPTIONS] NAME VALUE
 
-  Create or change a configuration variable for IProfile.
+  Create or change a settings variable for IProfile.
 
 Options:
-  --profile TEXT  Set a profile to apply the config.
   --help          Show this message and exit.
 ```
 
@@ -164,28 +106,23 @@ $ iprofile config django myproject.settings
 ```
 
 ```
-$ iprofile config project_path custom/path/my_profiles/
-```
-
-```
-$ iprofile config ipython_path ~/profile_autoreload/ --profile autoreload
+$ iprofile config path custom/path/my_profiles/
 ```
 
 ***
 
 ## Command: [CREATE](#command-create)
 
-###### Description: Create a new profile and save it on IPython's path.
+###### Description: Create a new profile.
 
 ```
 Usage: iprofile create [OPTIONS] NAME
 
-  Create a new profile and save it on IPython's path.
+  Create a new profile.
 
 Options:
-  --no-symlink        Doesn't save the files as symlinks.
-  --profile-dir PATH  Set the IPython profile path.
-  --help              Show this message and exit.
+  --active  Activate the new profile.
+  --help    Show this message and exit.
 ```
 
 ##### Examples:
@@ -195,27 +132,19 @@ $ iprofile create autoreload
 ```
 
 ```
-$ iprofile create autoreload --no-symlink
-```
-
-```
-$ iprofile create autoreload --profile-dir="~/profiles/autoreload/"
-```
-
-```
-$ iprofile create autoreload --no-symlink --profile-dir="~/profiles/autoreload/"
+$ iprofile create autoreload --active
 ```
 
 ***
 
 ## Command: [DEACTIVATE](#command-deactivate)
 
-###### Description: Deactivate the active profile for IPython.
+###### Description: Deactivate the active profile.
 
 ```
 Usage: iprofile deactivate [OPTIONS]
 
-  Deactivate the active profile for IPython.
+  Deactivate the active profile.
 
 Options:
   --help  Show this message and exit.
@@ -265,7 +194,7 @@ Usage: iprofile django [OPTIONS] [NAME] [IPYTHON_OPTIONS]...
   Open a Django shell using IProfile.
 
 Options:
-  --settings TEXT  Set an alternative Django settings module.
+  --settings TEXT  Set the Django settings module.
   --help           Show this message and exit.
 ```
 
@@ -303,7 +232,8 @@ Usage: iprofile init [OPTIONS] [PATH]
   Initialize IProfile.
 
 Options:
-  --help  Show this message and exit.
+  --path TEXT  Set the iprofile folder path/name.
+  --help       Show this message and exit.
 
 ```
 
@@ -328,9 +258,9 @@ Usage: iprofiles list [OPTIONS]
 
   Show a list of all profiles.
 
-Options:
-  --show-only [names|paths]  Show only the specified atribute.
-  --help                     Show this message and exit.
+Options:  
+  --names-only  Show only the profiles names.
+  --help        Show this message and exit.
 ```
 
 ##### Examples:
@@ -340,65 +270,7 @@ $ iprofile list
 ```
 
 ```
-$ iprofile list --show-only names
-```
-
-```
-$ iprofile list --show-only paths
-```
-
-***
-
-## Command: [MAGIC](#command-magic)
-
-###### Description: Load a IPython magic script.
-
-```
-Usage: iprofile magic [OPTIONS] PROFILE SCRIPT [FILENAME]
-
-  Load a IPython magic script.
-
-Options:
-  --help  Show this message and exit.
-```
-
-##### Examples:
-
-```
-$ iprofile magic my_profile autoreload 00_autoreload
-```
-
-```
-$ iprofile magic . autoreload 00_autoreload
-```
-
-```
-$ iprofile magic my_profile autoreload
-```
-
-***
-## Command: [SAVE](#command-save)
-
-###### Description: Save changes to IPython's path.
-
-```
-Usage: iprofile save [OPTIONS] [NAME]
-
-  Save changes to IPython's path.
-
-Options:
-  --no-symlink  Doesn't save the files as symlinks.
-  --help        Show this message and exit.
-```
-
-##### Examples:
-
-```
-$ iprofile save autoreload
-```
-
-```
-$ iprofile save autoreload --no-symlinks
+$ iprofile list --names-only
 ```
 
 ***
