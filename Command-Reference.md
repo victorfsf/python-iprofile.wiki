@@ -1,8 +1,6 @@
 # Version
 
-**This document is for IProfile v0.3.0+**
-
-For v0.2.1, check this [directory](https://github.com/victorfsf/python-iprofile/tree/0.2.1/docs).
+**This document is for IProfile v0.3.0+.** For v0.2.1, check this [directory](https://github.com/victorfsf/python-iprofile/tree/0.2.1/docs).
 
 # Sumary
 
@@ -189,7 +187,6 @@ $ iprofile delete --no-input
 ```
 
 ***
-
 ## Command: [DJANGO](#command-django)
 
 ###### Description: Open a Django shell using IProfile.
@@ -224,6 +221,28 @@ $ iprofile django --settings custom.settings
 
 ```
 $ iprofile django autoreload --settings custom.settings -- --log-level=DEBUG
+```
+
+***
+
+## Command: [GITIGNORE](#command-gitignore)
+
+###### Description: Add a default .gitignore file inside your iprofiles path.
+
+```
+Usage: iprofile gitignore [OPTIONS]
+
+  Add a default .gitignore file inside your iprofiles path.
+
+Options:
+  --help  Show this message and exit.
+
+```
+
+##### Example:
+
+```
+$ iprofile gitignore
 ```
 
 ***
