@@ -1,6 +1,7 @@
 # Version
 
-This document is for IProfile v0.3.0+.
+**This document is for IProfile v0.3.0+**
+
 For v0.2.1, check this [directory](https://github.com/victorfsf/python-iprofile/tree/0.2.1/docs).
 
 # Sumary
