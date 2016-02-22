@@ -11,6 +11,7 @@
 
 - Reworked the whole project: new structure, lots of refactoring.
 - Added a new command: [`gitignore`](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-gitignore)
+- Moved the old documentation (v0.2.1) to [here](https://github.com/victorfsf/python-iprofile/tree/0.2.1/docs).
 - Deprecated commands: 
     - `clear`
     - `save`
