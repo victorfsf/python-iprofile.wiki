@@ -8,6 +8,7 @@
 - [Why use it?](#why-use-it)
 - [Usage](#usage)
     - [Running IProfile](#running-iprofile)
+    - [Initializing IProfile](#initializing-iprofile)
     - [Creating a new Profile](#creating-a-new-profile)
         - [Editing the startup files](#editing-the-startup-files)
     - [Opening IPython shell](#opening-ipython-shell)
