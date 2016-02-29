@@ -13,6 +13,8 @@
 - Fixed error message when the `django` command is called and django is not installed.
 - Changed LICENSE to MIT on PYPI
 
+***
+
 ## v0.3.0
 
 - Reworked the whole project: new structure, lots of refactoring.
@@ -23,6 +25,8 @@
     - `save`
     - `magic`
     - `add`
+
+***
 
 ## v0.2.1
 
