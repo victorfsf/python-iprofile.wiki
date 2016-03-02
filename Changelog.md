@@ -8,6 +8,11 @@
 
 # Development Status: [BETA](#development-status-beta)
 
+## v0.3.2
+
+- [Added new scripts to import other profiles](#).
+- [Added the "--active" option for the `init` command](#).
+
 ## v0.3.1
 
 - Fixed error message when the `django` command is called and django is not installed.
