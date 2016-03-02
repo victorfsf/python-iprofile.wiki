@@ -1,6 +1,7 @@
 # Sumary
 
 - [Development Status: BETA](#development-status-beta)
+    - [v0.3.2](#v032)
     - [v0.3.1](#v031)
     - [v0.3.0](#v030)
     - [v0.2.1](#v021)
@@ -10,7 +11,8 @@
 
 ## v0.3.2
 
-- [Added new scripts to import other profiles](#).
+- [Added a new script to import other profiles](#).
+- [Added a new script to import folders from the startup directory](#).
 - [Added the "--active" option for the `init` command](#).
 
 ## v0.3.1
