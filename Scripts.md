@@ -6,6 +6,8 @@
 
 - [Pre-made Scripts](#scripts)
     - [Importing all Django models](#importing-all-django-models)
+    - [Importing Profiles](#importing-profiles)
+    - [Importing Folders](#importing-folders)
 - [IPython Magic Scripts](#ipython-magic-scripts)
 
 # Pre-made Scripts
@@ -27,6 +29,80 @@ all_models.load(__builtin__)
 ```
 
 This script will import every model inside your Django project.
+
+***
+
+## Importing Profiles
+
+Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the following code:
+
+```python
+
+from iprofile.scripts.imports import profile
+
+profile.load(__builtin__, '/path/to/project/and/profile/')
+
+```
+
+This script will look for a `startup` folder inside the given path and import every `*.py` file inside it into your file (`iprofiles/startup/01_imports.py`)
+
+Alternativelly, you can import only the folder you actually want, for example, if you have the following profile structure:
+
+```
+iprofiles
+└── autoreload
+    ├── ipython_config.py
+    └── startup
+        ├── 00_config.ipy
+        ├── README
+        └── scripts
+            ├── 01_scripts.py
+            └── 02_scripts.py
+```
+
+And all you want to import is inside the `scripts` directory, use the following code:
+
+```python
+
+from iprofile.scripts.imports import profile
+
+profile.load(__builtin__, '/path/to/project/and/profile/', folder='scripts')
+
+```
+
+***
+
+## Importing Folders
+
+Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the following code:
+
+```python
+
+from iprofile.scripts.imports import folder
+
+folder.load(__builtin__, 'scripts')
+folder.load(__builtin__, 'scripts')
+
+```
+
+Since IPython can't load the contents of a folder inside the `startup` folder, this script will do it for you, but it can only be used inside the profile's project and will only find folders inside the `startup` folder. So, if you have the following structure:
+
+```
+iprofiles
+└── autoreload
+    ├── ipython_config.py
+    └── startup
+        ├── 00_config.ipy
+        ├── README
+        └── scripts
+            ├── 01_scripts.py
+            └── 02_scripts.py
+            └── more_scripts
+                ├── 01_more_scripts.py
+                └── 02_more_scripts.py     
+```
+
+Then the script will be able to find the `01_scripts.py`, `02_scripts.py`, `01_more_scripts.py` and `02_more_scripts.py` files.
 
 ***
 
