@@ -85,7 +85,7 @@ folder.load(__builtin__, 'scripts')
 
 ```
 
-Since IPython can't load the contents of a folder inside the `startup` folder, this script will do it for you, but it can only be used inside the profile's project and will only find folders inside the `startup` folder. So, if you have the following structure:
+Since IPython can't load the contents of a folder inside the `startup` folder, this script will do it for you, but it can only be used inside the profile's project and will only find folders inside `startup`. So, if you have the following structure:
 
 ```
 iprofiles
