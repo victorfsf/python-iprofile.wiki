@@ -27,4 +27,6 @@ settings:
     active: null
     # The default Django settings module, if you're using Django.
     django: null
+    # Appended IProfile projects
+    append: null
 ```
