@@ -1,6 +1,7 @@
 # Sumary
 
 - [Development Status: BETA](#development-status-beta)
+    - [v0.3.3](#v033)
     - [v0.3.2](#v032)
     - [v0.3.1](#v031)
     - [v0.3.0](#v030)
@@ -9,10 +10,16 @@
 
 # Development Status: [BETA](#development-status-beta)
 
+## v0.3.3
+
+- Made it possible to append multiple projects to `iprofile.yml`, [so you can use its profiles](#).
+- Added the `append` settings variable, to store the paths for others projects.
+- Added the "--project" (or "-p") option to the following commands: `activate`, `django` & `shell`.
+
 ## v0.3.2
 
-- [Added a new script to import other profiles](#).
-- [Added a new script to import folders from the startup directory](#).
+- [Added a new script to import other profiles](https://github.com/victorfsf/python-iprofile/wiki/Scripts#importing-profiles).
+- [Added a new script to import folders from the startup directory](https://github.com/victorfsf/python-iprofile/wiki/Scripts#importing-folders).
 - [Added the "--active" option for the `init` command](#).
 
 ## v0.3.1
