@@ -53,18 +53,28 @@ Commands:
 ###### Description: Set the active profile.
 
 ```
-Usage: iprofile activate [OPTIONS] NAME
+Usage: iprofile activate [OPTIONS] PROFILE
 
   Set the active profile.
 
 Options:
-  --help  Show this message and exit.
+  -p, --project TEXT  Set where IProfile will search for the given profile
+                      name.
+  --help              Show this message and exit.
 ```
 
 ##### Example:
 
 ```
 $ iprofile activate autoreload
+```
+
+```
+$ iprofile activate models -p django
+```
+
+```
+$ iprofile activate models --project django
 ```
 
 ***
@@ -197,8 +207,10 @@ Usage: iprofile django [OPTIONS] [NAME] [IPYTHON_OPTIONS]...
   Open a Django shell using IProfile.
 
 Options:
-  --settings TEXT  Set the Django settings module.
-  --help           Show this message and exit.
+  --settings TEXT     Set the Django settings module.
+  -p, --project TEXT  Set where IProfile will search for the given profile
+                      name.
+  --help              Show this message and exit.
 ```
 
 ##### Examples:
@@ -213,6 +225,14 @@ $ iprofile django autoreload -- --no-autoindent
 
 ```
 $ iprofile django
+```
+
+```
+$ iprofile django models -p django
+```
+
+```
+$ iprofile django models --project django
 ```
 
 ```
@@ -251,20 +271,24 @@ $ iprofile gitignore
 ###### Description: Initialize IProfile.
 
 ```
-Usage: iprofile init [OPTIONS] [PATH]
+Usage: iprofile init [OPTIONS]
 
   Initialize IProfile.
 
 Options:
-  --path TEXT  Set the iprofile folder path/name.
-  --help       Show this message and exit.
-
+  --path TEXT    Set the iprofile folder path/name.
+  --active TEXT  Set the active profile.
+  --help         Show this message and exit.
 ```
 
 ##### Examples:
 
 ```
-$ iprofile init my_profiles
+$ iprofile init --path my_profiles
+```
+
+```
+$ iprofile init --active autoreload
 ```
 
 ```
@@ -304,12 +328,14 @@ $ iprofile list --names-only
 ######  Open IPython with a given profile name (or the active profile).
 
 ```
-Usage: iprofile shell [OPTIONS] [NAME] [IPYTHON_OPTIONS]...
+Usage: iprofile shell [OPTIONS] [PROFILE] [IPYTHON_OPTIONS]...
 
   Open IPython with a given profile name (or the active profile).
 
 Options:
-  --help  Show this message and exit.
+  -p, --project TEXT  Set where IProfile will search for the given profile
+                      name.
+  --help              Show this message and exit.
 ```
 
 ##### Examples:
@@ -320,6 +346,14 @@ $ iprofile shell
 
 ```
 $ iprofile shell autoreload
+```
+
+```
+$ iprofile shell models -p django
+```
+
+```
+$ iprofile shell models --project django
 ```
 
 ```
