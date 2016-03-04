@@ -30,3 +30,24 @@ settings:
     # Appended IProfile projects
     append: null
 ```
+
+#### Example:
+
+
+```yaml
+settings:
+    # Sets the iprofile path name. 
+    # This path will be used to create the profiles.
+    path: iprofiles
+    # The active profile
+    active: autoreload
+    # The default Django settings module, if you're using Django.
+    django: my_project.settings
+    # Appended IProfile projects
+    append:
+        global: /path/to/another/project/iprofiles/
+```
+
+***
+
+### [^ Back to Top ^](#)
