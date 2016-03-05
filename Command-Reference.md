@@ -161,19 +161,31 @@ $ iprofile config path custom/path/my_profiles/
 ###### Description: Create a new profile.
 
 ```
-Usage: iprofile create [OPTIONS] NAME
+Usage: iprofile create [OPTIONS] PROFILE
 
   Create a new profile.
 
 Options:
-  --active  Activate the new profile.
-  --help    Show this message and exit.
+  --active            Activate the new profile.
+  -p, --project TEXT  Set where IProfile will search for the given profile
+                      name.
+  --no-ignore         Don't create the profile if there's already one with the
+                      same name in any project.
+  --help              Show this message and exit.
 ```
 
 ##### Examples:
 
 ```
 $ iprofile create autoreload
+```
+
+```
+$ iprofile create autoreload -p global
+```
+
+```
+$ iprofile create autoreload --project global
 ```
 
 ```
@@ -208,19 +220,29 @@ $ iprofile deactivate
 ###### Description: Completely delete the profile and its files.
 
 ```
-Usage: iprofile delete [OPTIONS] [NAME]
+Usage: iprofile delete [OPTIONS] [PROFILE]
 
   Completely delete the profile and its files.
 
 Options:
-  --no-input  Take no input from the command.
-  --help      Show this message and exit.
+  --no-input          Take no input from the command.
+  -p, --project TEXT  Set where IProfile will search for the given profile
+                      name.
+  --help              Show this message and exit.
 ```
 
 ##### Examples:
 
 ```
 $ iprofile delete autoreload
+```
+
+```
+$ iprofile delete autoreload -p global
+```
+
+```
+$ iprofile delete autoreload --project global
 ```
 
 ```
