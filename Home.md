@@ -197,7 +197,7 @@ $ iprofile shell . -- --confirm-exit
 
 #### Using the Django shell
 
-*Only tested with Django 1.7 or greater.*
+*Only tested with Django 1.7+.*
 
 You can also open a Django shell by setting the `django` config on `iprofile.yml`:
 
@@ -295,6 +295,20 @@ my_global_profile:magic
 ```
 
 If we run a command calling any of these profiles without using the `--project` option, IProfile will match the first profile it finds.
+
+#### Removing appended Projects
+
+You can remove a project from the `append` settings variable by running:
+
+```
+$ iprofile pop <PROJECT NAME>
+```
+
+Example:
+
+```
+$ iprofile pop global
+```
 
 ## Deleting Profiles
 
