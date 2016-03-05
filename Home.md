@@ -271,7 +271,7 @@ $ iprofile shell my_global_profile -p global
 ```
 
 The `-p` or `--project` option is useful when you append multiple projects and you end up having repeated profile names.
-For example, let's say we appended a new project called `magic` that also has a `my_global_profile` and `autoreload` profiles. 
+For example, let's say we appended a new project called `magic` that also has the `my_global_profile` and `autoreload` profiles. 
 We'll have the following output after running the `list` command:
 
 ```
