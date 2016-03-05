@@ -16,6 +16,7 @@
 - [Command: GITIGNORE](#command-gitignore)
 - [Command: INIT](#command-init)
 - [Command: LIST](#command-list)
+- [Command: POP](#command-pop)
 - [Command: SHELL](#command-shell)
 
 ***
@@ -71,11 +72,11 @@ $ iprofile activate autoreload
 ```
 
 ```
-$ iprofile activate models -p django
+$ iprofile activate models -p global
 ```
 
 ```
-$ iprofile activate models --project django
+$ iprofile activate models --project global
 ```
 
 ***
@@ -281,11 +282,11 @@ $ iprofile django
 ```
 
 ```
-$ iprofile django models -p django
+$ iprofile django models -p global
 ```
 
 ```
-$ iprofile django models --project django
+$ iprofile django models --project global
 ```
 
 ```
@@ -376,6 +377,27 @@ $ iprofile list --names-only
 
 ***
 
+## Command: [POP](#command-shell)
+
+######  Remove a IProfile project path from your settings.
+
+```
+Usage: iprofile pop [OPTIONS] NAME
+
+  Remove a IProfile project path from your settings.
+
+Options:
+  --help  Show this message and exit.
+```
+
+##### Example:
+
+```
+$ iprofile pop global 
+```
+
+***
+
 ## Command: [SHELL](#command-shell)
 
 ######  Open IPython with a given profile name (or the active profile).
@@ -402,11 +424,11 @@ $ iprofile shell autoreload
 ```
 
 ```
-$ iprofile shell models -p django
+$ iprofile shell models -p global
 ```
 
 ```
-$ iprofile shell models --project django
+$ iprofile shell models --project global
 ```
 
 ```
