@@ -17,6 +17,7 @@
         - [Checking which Profile is active](#checking-which-profile-is-active)
         - [Using IPython Options](#using-ipython-options)
         - [Using the Django shell](#using-the-django-shell)
+    - [Appending Projects](#appending-projects)
     - [Deleting Profiles](#deleting-profiles)
     - [Listing Profiles](#listing-profiles)
 
@@ -217,6 +218,71 @@ $ iprofile django autoreload --settings path.to.custom.settings
 ```
 
 The Django shell command works exactly like the normal shell, so everything said on this [topic](#opening-ipython-shell) also applies to it.
+
+## Appending Projects
+
+Since `v0.3.3`, you can append other IProfile projects to your own project. Appending a project will let you activate and use its profiles like if they were part of your project's iprofiles.
+Now, assuming I previously ran the following commands at my home directory (a.k.a. `~/`):
+
+```
+$ cd ~
+
+$ iprofile init --path .iprofiles/
+
+$ iprofile create my_global_profile
+```
+Let's go back to our project directory and run the `append` and `list` commands:
+
+```
+$ cd /path/to/potatoes/
+
+$ iprofile append global ~/.iprofiles/
+
+$ iprofile list
+```
+
+After listing your profiles, you'll see the following output:
+
+```
+2 profiles were found:
+autoreload
+my_global_profile:global
+```
+
+As you can see, there's a profile called `my_global_profile` that came from the `global` project.
+Now, you can simply run any of the commands bellow:
+
+```
+$ iprofile activate my_global_profile
+
+$ iprofile activate my_global_profile -p global
+```
+
+```
+$ iprofile django my_global_profile
+
+$ iprofile django my_global_profile -p global
+```
+
+```
+$ iprofile shell my_global_profile
+
+$ iprofile shell my_global_profile -p global
+```
+
+The `-p` or `--project` option is useful when you append multiple projects and you end up having repeated profile names.
+For example, let's say we appended a new project called `magic` that also has a `my_global_profile` and `autoreload` profiles. 
+We'll have the following output after running the `list` command:
+
+```
+4 profiles were found:
+autoreload
+autoreload:magic
+my_global_profile:global
+my_global_profile:magic
+```
+
+If we run a command calling any of these profiles without using the `--project` option, IProfile will match the first profile it finds.
 
 ## Deleting Profiles
 
