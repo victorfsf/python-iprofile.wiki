@@ -13,7 +13,8 @@
 ## v0.3.3
 
 - Made it possible to append multiple projects to `iprofile.yml`, [so you can use its profiles](#).
-- Added the `append` settings variable, to store the paths for others projects.
+- [Added the `append` command](#).
+- Added the `append` settings variable to store the paths for others projects.
 - Added the "--project" (or "-p") option to the following commands: `activate`, `django` & `shell`.
 
 ## v0.3.2
