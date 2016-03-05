@@ -7,6 +7,7 @@
 - [IProfile Command List](#iprofile-command-list)
 - [Command: ACTIVATE](#command-activate)
 - [Command: ACTIVE](#command-active)
+- [Command: APPEND](#command-append)
 - [Command: CONFIG](#command-config)
 - [Command: CREATE](#command-create)
 - [Command: DEACTIVATE](#command-deactivate)
@@ -96,6 +97,36 @@ Options:
 
 ```
 $ iprofile active
+```
+
+***
+
+## Command: [APPEND](#command-append)
+
+###### Description: Append a IProfile project path to your settings.
+
+```
+Usage: iprofile append [OPTIONS] NAME PATH
+
+  Append a IProfile project path to your settings.
+
+Options:
+  -f, --force  Forcefully append a project path.
+  --help       Show this message and exit.
+```
+
+##### Example:
+
+```
+$ iprofile append global ~/.iprofiles/
+```
+
+```
+$ iprofile append global ~/.iprofiles/ -f
+```
+
+```
+$ iprofile append global ~/.iprofiles/ --force
 ```
 
 ***
