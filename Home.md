@@ -253,6 +253,18 @@ As you can see, there's a profile called `my_global_profile` that came from the 
 Now, you can simply run any of the commands bellow:
 
 ```
+$ iprofile create another_profile
+
+$ iprofile create another_profile -p global
+```
+
+```
+$ iprofile delete my_global_profile
+
+$ iprofile delete my_global_profile -p global
+```
+
+```
 $ iprofile activate my_global_profile
 
 $ iprofile activate my_global_profile -p global
