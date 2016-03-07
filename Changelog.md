@@ -13,8 +13,8 @@
 ## v0.3.3
 
 - Made it possible to append multiple projects to `iprofile.yml`, [so you can use its profiles](https://github.com/victorfsf/python-iprofile/wiki#appending-projects).
-- Added a new command: [APPEND](https://github.com/victorfsf/python-iprofile/blob/master/docs/commands.md#command-append).
-- Added a new command: [POP](https://github.com/victorfsf/python-iprofile/blob/master/docs/commands.md#command-pop).
+- Added a new command: [APPEND](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-append).
+- Added a new command: [POP](https://github.com/victorfsf/python-iprofile/wiki/Command-Reference#command-pop).
 - Added the `append` settings variable to store the paths for others projects.
 - Added the "--project" (or "-p") option to the following commands: `create`, `delete`, `activate`, `django` & `shell`.
 - Added the "--no-ignore" option to the following command: `create`.
