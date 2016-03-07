@@ -40,8 +40,8 @@ Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the fo
 
 from iprofile.scripts.imports import profile
 
-profile.load(__builtin__, '/path/to/project/and/profile/')
-
+profile.load(__builtin__, 'PROFILE PATH')
+# Ex.: profile.load(__builtin__, '/path/to/project/and/profile/')
 ```
 
 This script will look for a `startup` folder inside the given path and import every `*.py` file inside it into your file (`iprofiles/startup/01_imports.py`)
@@ -80,9 +80,8 @@ Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the fo
 
 from iprofile.scripts.imports import folder
 
-folder.load(__builtin__, 'scripts')
-folder.load(__builtin__, 'scripts')
-
+folder.load(__builtin__, 'FOLDER NAME')
+# Ex.: folder.load(__builtin__, 'scripts')
 ```
 
 Since IPython can't load the contents of a folder inside the `startup` folder, this script will do it for you, but it can only be used inside the profile's project and will only find folders inside `startup`. So, if you have the following structure:
