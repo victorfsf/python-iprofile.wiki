@@ -34,7 +34,7 @@ This script will import every model inside your Django project.
 
 ## Importing Profiles
 
-Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the following code:
+Open a startup script, like `iprofiles/myprofile/startup/01_imports.py`, then paste the following code:
 
 ```python
 
