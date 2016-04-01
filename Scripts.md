@@ -18,7 +18,7 @@ IProfile comes with a module for pre-made scripts that can be imported in a star
 
 ## Importing all Django models
 
-Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the following code:
+Open a startup script, like `iprofiles/myprofile/startup/01_imports.py`, then paste the following code:
 
 ```python
 
@@ -44,7 +44,7 @@ profile.load(__builtin__, 'PROFILE PATH')
 # Ex.: profile.load(__builtin__, '/path/to/project/and/profile/')
 ```
 
-This script will look for a `startup` folder inside the given path and import every `*.py` file inside it into your file (`iprofiles/startup/01_imports.py`)
+This script will look for a `startup` folder inside the given path and import every `*.py` file inside it into your file (`iprofiles/myprofile/startup/01_imports.py`)
 
 Alternativelly, you can import only the folder you actually want, for example, if you have the following profile structure:
 
@@ -74,7 +74,7 @@ profile.load(__builtin__, '/path/to/project/and/profile/', folder='scripts')
 
 ## Importing Folders
 
-Open a startup script, like `iprofiles/startup/01_imports.py`, then paste the following code:
+Open a startup script, like `iprofiles/myprofile/startup/01_imports.py`, then paste the following code:
 
 ```python
 
